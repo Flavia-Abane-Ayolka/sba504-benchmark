@@ -1,0 +1,18 @@
+ProcessingMethod,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+504 Basic,1,36648,9,0.02,0.01,0.05,few events
+504 Basic,3,35313,439,1.24,1.13,1.36,
+504 Basic,5,32802,1347,4.11,3.9,4.33,
+504 Basic,10,26777,2742,10.24,9.88,10.61,
+504 Basic,15,20181,2863,14.19,13.71,14.67,
+ALP Express,1,1676,0,0.0,0.0,0.23,few events
+ALP Express,3,418,0,0.0,0.0,0.91,few events
+Accredited Lenders Program,1,65224,9,0.01,0.01,0.03,few events
+Accredited Lenders Program,3,60561,479,0.79,0.72,0.86,
+Accredited Lenders Program,5,53537,1444,2.7,2.56,2.84,
+Accredited Lenders Program,10,38850,2700,6.95,6.7,7.21,
+Accredited Lenders Program,15,23932,2743,11.46,11.06,11.87,
+Premier Certified Lenders Program,1,7735,0,0.0,0.0,0.05,few events
+Premier Certified Lenders Program,3,7675,73,0.95,0.76,1.19,
+Premier Certified Lenders Program,5,7485,400,5.34,4.86,5.88,
+Premier Certified Lenders Program,10,7345,924,12.58,11.84,13.36,
+Premier Certified Lenders Program,15,7278,970,13.33,12.57,14.13,

@@ -1,0 +1,16 @@
+stage,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+Change of ownership,1,23805.0,0.0,0.0,0.0,0.02,few events
+Change of ownership,3,17009.0,75.0,0.44,0.35,0.55,
+Change of ownership,5,11408.0,210.0,1.84,1.61,2.1,
+Change of ownership,10,,,,,,suppressed (fewer than 30 loans)
+Change of ownership,15,,,,,,suppressed (fewer than 30 loans)
+Existing,1,226197.0,91.0,0.04,0.03,0.05,
+Existing,3,191777.0,2292.0,1.2,1.15,1.24,
+Existing,5,172684.0,5829.0,3.38,3.29,3.46,
+Existing,10,125433.0,11331.0,9.03,8.88,9.19,
+Existing,15,88553.0,12219.0,13.8,13.57,14.03,
+Startup or new,1,104533.0,48.0,0.05,0.03,0.06,
+Startup or new,3,88086.0,1825.0,2.07,1.98,2.17,
+Startup or new,5,74825.0,4138.0,5.53,5.37,5.7,
+Startup or new,10,50424.0,6717.0,13.32,13.03,13.62,
+Startup or new,15,33786.0,6447.0,19.08,18.67,19.5,

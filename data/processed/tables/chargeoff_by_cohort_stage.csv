@@ -1,0 +1,39 @@
+cohort,stage,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+FY2001-2004,Existing,1,13759,1,0.01,0.0,0.04,few events
+FY2001-2004,Existing,3,13759,41,0.3,0.22,0.4,
+FY2001-2004,Existing,5,13759,174,1.26,1.09,1.47,
+FY2001-2004,Existing,10,13759,861,6.26,5.87,6.67,
+FY2001-2004,Existing,15,13759,1044,7.59,7.16,8.04,
+FY2001-2004,Startup or new,1,2438,0,0.0,0.0,0.16,few events
+FY2001-2004,Startup or new,3,2438,29,1.19,0.83,1.7,
+FY2001-2004,Startup or new,5,2438,108,4.43,3.68,5.32,
+FY2001-2004,Startup or new,10,2438,340,13.95,12.63,15.38,
+FY2001-2004,Startup or new,15,2438,396,16.24,14.83,17.76,
+FY2005-2008,Existing,1,21894,11,0.05,0.03,0.09,
+FY2005-2008,Existing,3,21894,589,2.69,2.48,2.91,
+FY2005-2008,Existing,5,21894,2043,9.33,8.95,9.72,
+FY2005-2008,Existing,10,21894,3855,17.61,17.11,18.12,
+FY2005-2008,Existing,15,21855,4035,18.46,17.95,18.98,
+FY2005-2008,Startup or new,1,2909,3,0.1,0.04,0.3,few events
+FY2005-2008,Startup or new,3,2909,137,4.71,4.0,5.54,
+FY2005-2008,Startup or new,5,2909,401,13.78,12.58,15.09,
+FY2005-2008,Startup or new,10,2909,688,23.65,22.14,25.23,
+FY2005-2008,Startup or new,15,2899,721,24.87,23.33,26.48,
+FY2017-2020,Change of ownership,1,128,0,0.0,0.0,2.91,few events
+FY2017-2020,Change of ownership,3,128,0,0.0,0.0,2.91,few events
+FY2017-2020,Change of ownership,5,125,0,0.0,0.0,2.98,few events
+FY2017-2020,Existing,1,10013,0,0.0,0.0,0.04,few events
+FY2017-2020,Existing,3,9964,5,0.05,0.02,0.12,few events
+FY2017-2020,Existing,5,9167,10,0.11,0.06,0.2,
+FY2017-2020,Startup or new,1,1562,0,0.0,0.0,0.25,few events
+FY2017-2020,Startup or new,3,1542,1,0.06,0.01,0.37,few events
+FY2017-2020,Startup or new,5,1322,2,0.15,0.04,0.55,few events
+FY2021-2026,Change of ownership,1,576,0,0.0,0.0,0.66,few events
+FY2021-2026,Change of ownership,3,279,0,0.0,0.0,1.36,few events
+FY2021-2026,Change of ownership,5,49,0,0.0,0.0,7.27,few events
+FY2021-2026,Existing,1,15800,0,0.0,0.0,0.02,few events
+FY2021-2026,Existing,3,9963,7,0.07,0.03,0.14,few events
+FY2021-2026,Existing,5,2113,2,0.09,0.03,0.34,few events
+FY2021-2026,Startup or new,1,2329,0,0.0,0.0,0.16,few events
+FY2021-2026,Startup or new,3,1216,1,0.08,0.01,0.46,few events
+FY2021-2026,Startup or new,5,209,0,0.0,0.0,1.8,few events

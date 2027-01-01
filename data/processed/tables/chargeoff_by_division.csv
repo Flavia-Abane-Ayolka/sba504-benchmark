@@ -1,0 +1,51 @@
+division,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+East North Central,1,15868,1,0.01,0.0,0.04,few events
+East North Central,3,14915,109,0.73,0.61,0.88,
+East North Central,5,13397,377,2.81,2.55,3.11,
+East North Central,10,10245,847,8.27,7.75,8.82,
+East North Central,15,6880,898,13.05,12.28,13.87,
+East South Central,1,2254,0,0.0,0.0,0.17,few events
+East South Central,3,2132,43,2.02,1.5,2.71,
+East South Central,5,2000,130,6.5,5.5,7.67,
+East South Central,10,1656,256,15.46,13.8,17.28,
+East South Central,15,1214,258,21.25,19.04,23.64,
+Middle Atlantic,1,6087,1,0.02,0.0,0.09,few events
+Middle Atlantic,3,5631,31,0.55,0.39,0.78,
+Middle Atlantic,5,4986,113,2.27,1.89,2.72,
+Middle Atlantic,10,3834,249,6.49,5.76,7.32,
+Middle Atlantic,15,2613,268,10.26,9.15,11.48,
+Mountain,1,15384,1,0.01,0.0,0.04,few events
+Mountain,3,14266,163,1.14,0.98,1.33,
+Mountain,5,12795,526,4.11,3.78,4.47,
+Mountain,10,9962,957,9.61,9.04,10.2,
+Mountain,15,7345,987,13.44,12.68,14.24,
+New England,1,7672,1,0.01,0.0,0.07,few events
+New England,3,7109,53,0.75,0.57,0.97,
+New England,5,6310,149,2.36,2.01,2.77,
+New England,10,4485,312,6.96,6.25,7.74,
+New England,15,2967,321,10.82,9.75,11.99,
+Pacific,1,29923,0,0.0,0.0,0.01,few events
+Pacific,3,28193,142,0.5,0.43,0.59,
+Pacific,5,25731,607,2.36,2.18,2.55,
+Pacific,10,20463,1354,6.62,6.28,6.97,
+Pacific,15,14715,1394,9.47,9.01,9.96,
+South Atlantic,1,15983,7,0.04,0.02,0.09,few events
+South Atlantic,3,14780,242,1.64,1.44,1.85,
+South Atlantic,5,13293,734,5.52,5.15,5.92,
+South Atlantic,10,10346,1331,12.86,12.23,13.52,
+South Atlantic,15,7463,1373,18.4,17.53,19.29,
+Territories,1,846,0,0.0,0.0,0.45,few events
+Territories,3,795,8,1.01,0.51,1.97,few events
+Territories,5,746,20,2.68,1.74,4.1,
+Territories,10,629,92,14.63,12.08,17.6,
+Territories,15,364,110,30.22,25.73,35.12,
+West North Central,1,10583,4,0.04,0.01,0.1,few events
+West North Central,3,9879,77,0.78,0.62,0.97,
+West North Central,5,8847,247,2.79,2.47,3.16,
+West North Central,10,6723,498,7.41,6.81,8.06,
+West North Central,15,4602,506,11.0,10.12,11.93,
+West South Central,1,6683,3,0.04,0.02,0.13,few events
+West South Central,3,6267,123,1.96,1.65,2.34,
+West South Central,5,5719,288,5.04,4.5,5.63,
+West South Central,10,4629,470,10.15,9.32,11.06,
+West South Central,15,3228,461,14.28,13.12,15.53,

@@ -1,0 +1,96 @@
+sector_name,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+Accommodation (excl. food services),1,17929.0,4.0,0.02,0.01,0.06,few events
+Accommodation (excl. food services),3,16546.0,40.0,0.24,0.18,0.33,
+Accommodation (excl. food services),5,14760.0,148.0,1.0,0.85,1.18,
+Accommodation (excl. food services),10,9848.0,539.0,5.47,5.04,5.94,
+Accommodation (excl. food services),15,5959.0,687.0,11.53,10.74,12.36,
+Administrative and waste services,1,21859.0,15.0,0.07,0.04,0.11,
+Administrative and waste services,3,17403.0,330.0,1.9,1.7,2.11,
+Administrative and waste services,5,14714.0,821.0,5.58,5.22,5.96,
+Administrative and waste services,10,8958.0,1109.0,12.38,11.71,13.08,
+Administrative and waste services,15,6409.0,1054.0,16.45,15.56,17.37,
+Agriculture and forestry,1,7549.0,0.0,0.0,0.0,0.05,few events
+Agriculture and forestry,3,6954.0,29.0,0.42,0.29,0.6,
+Agriculture and forestry,5,6356.0,147.0,2.31,1.97,2.71,
+Agriculture and forestry,10,4621.0,421.0,9.11,8.31,9.97,
+Agriculture and forestry,15,2922.0,456.0,15.61,14.34,16.97,
+"Arts, entertainment and recreation",1,18121.0,9.0,0.05,0.03,0.09,few events
+"Arts, entertainment and recreation",3,14835.0,328.0,2.21,1.99,2.46,
+"Arts, entertainment and recreation",5,12752.0,770.0,6.04,5.64,6.47,
+"Arts, entertainment and recreation",10,7631.0,1177.0,15.42,14.63,16.25,
+"Arts, entertainment and recreation",15,4952.0,1157.0,23.36,22.21,24.56,
+Construction,1,35643.0,21.0,0.06,0.04,0.09,
+Construction,3,27564.0,557.0,2.02,1.86,2.19,
+Construction,5,23140.0,1247.0,5.39,5.11,5.69,
+Construction,10,14413.0,1841.0,12.77,12.24,13.33,
+Construction,15,10286.0,1831.0,17.8,17.07,18.55,
+Education,1,7136.0,2.0,0.03,0.01,0.1,few events
+Education,3,5774.0,114.0,1.97,1.65,2.37,
+Education,5,4950.0,259.0,5.23,4.65,5.89,
+Education,10,2947.0,348.0,11.81,10.69,13.02,
+Education,15,1989.0,339.0,17.04,15.46,18.76,
+Finance and insurance,1,9323.0,4.0,0.04,0.02,0.11,few events
+Finance and insurance,3,7825.0,79.0,1.01,0.81,1.26,
+Finance and insurance,5,6703.0,166.0,2.48,2.13,2.88,
+Finance and insurance,10,3415.0,219.0,6.41,5.64,7.28,
+Finance and insurance,15,2010.0,235.0,11.69,10.36,13.17,
+Health care and social assistance,1,57830.0,15.0,0.03,0.02,0.04,
+Health care and social assistance,3,49191.0,412.0,0.84,0.76,0.92,
+Health care and social assistance,5,43464.0,1017.0,2.34,2.2,2.49,
+Health care and social assistance,10,30159.0,2150.0,7.13,6.84,7.42,
+Health care and social assistance,15,20309.0,2310.0,11.37,10.94,11.82,
+Information,1,5164.0,1.0,0.02,0.0,0.11,few events
+Information,3,4412.0,78.0,1.77,1.42,2.2,
+Information,5,3980.0,169.0,4.25,3.66,4.92,
+Information,10,2843.0,326.0,11.47,10.35,12.69,
+Information,15,2096.0,341.0,16.27,14.75,17.91,
+Management of companies,1,318.0,0.0,0.0,0.0,1.19,few events
+Management of companies,3,270.0,1.0,0.37,0.07,2.07,few events
+Management of companies,5,231.0,1.0,0.43,0.08,2.41,few events
+Management of companies,10,113.0,4.0,3.54,1.39,8.75,few events
+Management of companies,15,67.0,4.0,5.97,2.35,14.37,few events
+Manufacturing (excl. food),1,37035.0,9.0,0.02,0.01,0.05,few events
+Manufacturing (excl. food),3,33466.0,396.0,1.18,1.07,1.3,
+Manufacturing (excl. food),5,30678.0,1209.0,3.94,3.73,4.16,
+Manufacturing (excl. food),10,23220.0,2570.0,11.07,10.67,11.48,
+Manufacturing (excl. food),15,17072.0,2654.0,15.55,15.01,16.1,
+"Mining, oil and gas",1,1263.0,0.0,0.0,0.0,0.3,few events
+"Mining, oil and gas",3,1159.0,4.0,0.35,0.13,0.88,few events
+"Mining, oil and gas",5,1048.0,20.0,1.91,1.24,2.93,
+"Mining, oil and gas",10,766.0,54.0,7.05,5.44,9.08,
+"Mining, oil and gas",15,513.0,41.0,7.99,5.95,10.66,
+Other services,1,56328.0,21.0,0.04,0.02,0.06,
+Other services,3,48208.0,815.0,1.69,1.58,1.81,
+Other services,5,42959.0,2040.0,4.75,4.55,4.95,
+Other services,10,30063.0,3790.0,12.61,12.24,12.99,
+Other services,15,21949.0,4055.0,18.47,17.97,18.99,
+Professional services,1,40081.0,20.0,0.05,0.03,0.08,
+Professional services,3,32201.0,426.0,1.32,1.2,1.45,
+Professional services,5,27900.0,961.0,3.44,3.24,3.66,
+Professional services,10,18369.0,1495.0,8.14,7.75,8.54,
+Professional services,15,12386.0,1448.0,11.69,11.14,12.27,
+Public administration,1,78.0,0.0,0.0,0.0,4.69,few events
+Public administration,3,46.0,1.0,2.17,0.38,11.34,few events
+Public administration,5,34.0,1.0,2.94,0.52,14.92,few events
+Public administration,10,,,,,,suppressed (fewer than 30 loans)
+Public administration,15,,,,,,suppressed (fewer than 30 loans)
+Real estate and rental,1,12760.0,3.0,0.02,0.01,0.07,few events
+Real estate and rental,3,11145.0,119.0,1.07,0.89,1.28,
+Real estate and rental,5,9471.0,261.0,2.76,2.44,3.11,
+Real estate and rental,10,5991.0,537.0,8.96,8.27,9.71,
+Real estate and rental,15,3682.0,547.0,14.86,13.74,16.04,
+Transportation and warehousing,1,16256.0,12.0,0.07,0.04,0.13,
+Transportation and warehousing,3,12652.0,308.0,2.43,2.18,2.72,
+Transportation and warehousing,5,10343.0,557.0,5.39,4.97,5.84,
+Transportation and warehousing,10,5904.0,651.0,11.03,10.25,11.85,
+Transportation and warehousing,15,4029.0,622.0,15.44,14.36,16.59,
+Utilities,1,431.0,0.0,0.0,0.0,0.88,few events
+Utilities,3,338.0,6.0,1.78,0.82,3.82,few events
+Utilities,5,287.0,6.0,2.09,0.96,4.49,few events
+Utilities,10,165.0,11.0,6.67,3.76,11.54,
+Utilities,15,112.0,11.0,9.82,5.57,16.73,
+Wholesale (excl. grocery),1,20345.0,11.0,0.05,0.03,0.1,
+Wholesale (excl. grocery),3,17623.0,264.0,1.5,1.33,1.69,
+Wholesale (excl. grocery),5,15865.0,698.0,4.4,4.09,4.73,
+Wholesale (excl. grocery),10,11862.0,1284.0,10.82,10.28,11.4,
+Wholesale (excl. grocery),15,8467.0,1265.0,14.94,14.2,15.72,

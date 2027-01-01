@@ -1,0 +1,16 @@
+term_class,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+10 years or less,1,3855.0,4.0,0.1,0.04,0.27,few events
+10 years or less,3,3714.0,61.0,1.64,1.28,2.1,
+10 years or less,5,3522.0,161.0,4.57,3.93,5.31,
+10 years or less,10,2987.0,302.0,10.11,9.08,11.24,
+10 years or less,15,1888.0,282.0,14.94,13.4,16.62,
+Over 10 to 20 years,1,83861.0,14.0,0.02,0.01,0.03,
+Over 10 to 20 years,3,83353.0,921.0,1.1,1.04,1.18,
+Over 10 to 20 years,5,81916.0,3024.0,3.69,3.56,3.82,
+Over 10 to 20 years,10,69970.0,6063.0,8.67,8.46,8.88,
+Over 10 to 20 years,15,49488.0,6293.0,12.72,12.43,13.01,
+Over 20 years,1,23567.0,0.0,0.0,0.0,0.02,few events
+Over 20 years,3,16900.0,9.0,0.05,0.03,0.1,few events
+Over 20 years,5,8386.0,6.0,0.07,0.03,0.16,few events
+Over 20 years,10,,,,,,suppressed (fewer than 30 loans)
+Over 20 years,15,,,,,,suppressed (fewer than 30 loans)
