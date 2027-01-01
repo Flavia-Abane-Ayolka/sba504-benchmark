@@ -1,0 +1,13 @@
+number,field,at_approval,year_1,year_3,year_5,in_sba_public_file,format,note
+1,Investment objective and asset type,Record,,,,No,Short code list,What the asset is for
+2,Approved project cost by source,Record,,,,Partly,Dollars,Public: 504 loan and lender loan. Not public: borrower contribution and total cost
+3,Actual project cost,,Report,If still open,,No,Dollars,Final cost once the project closes
+4,Approved completion date,Record,,,,No,Date,Date in the approved plan
+5,Actual completion date,,Report,If still open,,No,Date,Date the asset was ready for use
+6,Material changes to scope or baseline,,Report,Report,Report,No,Yes or no with reason code,Protects against moving the target without saying so
+7,Expected jobs,Record,,,,Partly,Full-time equivalents,Public: created and retained jobs combined. SBA does not review or audit the number
+8,Realized jobs,,Report,Report,Report,No,Full-time equivalents,Lenders already collect a two-year count for SBA. It is not in the public file
+9,Expected financial benefit,Record,,,,No,Revenue or savings band; NPV or IRR if one was prepared,Use the measure in the approved case
+10,Realized financial benefit,,,Report,Report,No,Same measure as field 9,Needed before any return can be claimed
+11,Operating status,,Report,Report,Report,No,Asset in approved use; business open at site,Separates project survival from loan survival
+12,Repayment status and reason the loan ended,,Report,Report,Report,Partly,Status and reason code,Public: paid in full or charged off. Not public: arrears and why a loan was paid early
