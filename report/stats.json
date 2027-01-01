@@ -1,0 +1,4817 @@
+{
+ "version": "1.0.4",
+ "asof": "2026-09-30",
+ "base_fy": 2025,
+ "qa504": {
+  "rows_read": 230665,
+  "exact_duplicates_dropped": 69,
+  "rule2_dropped": 48049,
+  "no_industry_code_dropped": 21922,
+  "kept": 160625,
+  "by_file": {
+   "FOIA_504_FY1991_FY2009_asof_260930.csv": {
+    "rows_read": 111066,
+    "rows_kept": 68847
+   },
+   "FOIA_504_FY2010_Present_asof_260930.csv": {
+    "rows_read": 119599,
+    "rows_kept": 91778
+   }
+  },
+  "blank_by_fy": {
+   "1991": 839,
+   "1992": 1149,
+   "1993": 1487,
+   "1994": 2256,
+   "1995": 2557,
+   "1996": 3931,
+   "1997": 2365,
+   "1998": 2762,
+   "1999": 2069,
+   "2000": 1868,
+   "2001": 8,
+   "2002": 4,
+   "2003": 22,
+   "2004": 37,
+   "2005": 7,
+   "2006": 10,
+   "2007": 19,
+   "2008": 37,
+   "2009": 62,
+   "2010": 6,
+   "2011": 32,
+   "2012": 93,
+   "2013": 207,
+   "2014": 95,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "kept_by_fy": {
+   "1991": 500,
+   "1992": 688,
+   "1993": 787,
+   "1994": 1221,
+   "1995": 1531,
+   "1996": 2389,
+   "1997": 1416,
+   "1998": 1770,
+   "1999": 2525,
+   "2000": 2117,
+   "2001": 3910,
+   "2002": 4036,
+   "2003": 5102,
+   "2004": 6199,
+   "2005": 6976,
+   "2006": 7568,
+   "2007": 8151,
+   "2008": 6801,
+   "2009": 5160,
+   "2010": 6034,
+   "2011": 6053,
+   "2012": 7092,
+   "2013": 5756,
+   "2014": 4444,
+   "2015": 4370,
+   "2016": 4605,
+   "2017": 4731,
+   "2018": 4610,
+   "2019": 4771,
+   "2020": 5601,
+   "2021": 7541,
+   "2022": 7139,
+   "2023": 4525,
+   "2024": 4591,
+   "2025": 5216,
+   "2026": 4699
+  },
+  "funded": 132166,
+  "headline_approved": 140329,
+  "headline_funded": 115023,
+  "paid_off_before_funded": 6,
+  "charged_off_before_funded": 0,
+  "funded_status_without_date": 25
+ },
+ "qa7a": {
+  "rows_read": 1976761,
+  "exact_duplicates_dropped": 1923,
+  "rule2_dropped": 493189,
+  "no_industry_code_dropped": 203802,
+  "kept": 1277847,
+  "by_file": {
+   "FOIA_7a_FY1991_FY1999_asof_260930.csv": {
+    "rows_read": 337033,
+    "rows_kept": 112514
+   },
+   "FOIA_7a_FY2000_FY2009_asof_260930.csv": {
+    "rows_read": 690333,
+    "rows_kept": 462454
+   },
+   "FOIA_7a_FY2010_FY2019_asof_260930.csv": {
+    "rows_read": 545751,
+    "rows_kept": 399183
+   },
+   "FOIA_7a_FY2020_Present_asof_260930.csv": {
+    "rows_read": 403644,
+    "rows_kept": 303696
+   }
+  },
+  "blank_by_fy": {
+   "1991": 10211,
+   "1992": 12943,
+   "1993": 14409,
+   "1994": 20286,
+   "1995": 31506,
+   "1996": 26428,
+   "1997": 25979,
+   "1998": 23972,
+   "1999": 18290,
+   "2000": 19702,
+   "2001": 73,
+   "2002": 0,
+   "2003": 0,
+   "2004": 0,
+   "2005": 0,
+   "2006": 0,
+   "2007": 0,
+   "2008": 0,
+   "2009": 1,
+   "2010": 1,
+   "2011": 0,
+   "2012": 1,
+   "2013": 0,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "kept_by_fy": {
+   "1991": 6105,
+   "1992": 8156,
+   "1993": 9100,
+   "1994": 11954,
+   "1995": 17505,
+   "1996": 14292,
+   "1997": 14380,
+   "1998": 13430,
+   "1999": 17592,
+   "2000": 17174,
+   "2001": 28262,
+   "2002": 34200,
+   "2003": 45688,
+   "2004": 54804,
+   "2005": 66007,
+   "2006": 67865,
+   "2007": 70017,
+   "2008": 48628,
+   "2009": 29809,
+   "2010": 34263,
+   "2011": 38971,
+   "2012": 32069,
+   "2013": 33461,
+   "2014": 38035,
+   "2015": 46775,
+   "2016": 47308,
+   "2017": 45848,
+   "2018": 44438,
+   "2019": 38015,
+   "2020": 31581,
+   "2021": 38462,
+   "2022": 35595,
+   "2023": 42634,
+   "2024": 53493,
+   "2025": 59498,
+   "2026": 42433
+  },
+  "funded": 1105302,
+  "headline_approved": 448926,
+  "headline_funded": 385809,
+  "paid_off_before_funded": 492,
+  "charged_off_before_funded": 1,
+  "funded_status_without_date": 1285
+ },
+ "local_rows": 160625,
+ "rare_before_pct": 27.88,
+ "rare_after_pct": 0.73,
+ "paid_in_full": {
+  "1": {
+   "loans": 96037.0,
+   "events": 868.0,
+   "rate_pct": 0.9,
+   "ci_low": 0.85,
+   "ci_high": 0.97
+  },
+  "3": {
+   "loans": 88721.0,
+   "events": 5938.0,
+   "rate_pct": 6.69,
+   "ci_low": 6.53,
+   "ci_high": 6.86
+  },
+  "5": {
+   "loans": 78578.0,
+   "events": 12949.0,
+   "rate_pct": 16.48,
+   "ci_low": 16.22,
+   "ci_high": 16.74
+  },
+  "10": {
+   "loans": 57726.0,
+   "events": 29180.0,
+   "rate_pct": 50.55,
+   "ci_low": 50.14,
+   "ci_high": 50.96
+  },
+  "15": {
+   "loans": 36145.0,
+   "events": 24522.0,
+   "rate_pct": 67.84,
+   "ci_low": 67.36,
+   "ci_high": 68.32
+  }
+ },
+ "competing": [
+  {
+   "cohort": "FY2005-2008",
+   "years": 10,
+   "competing_outcomes_pct": 18.59,
+   "payoffs_treated_as_censored_pct": 20.98
+  },
+  {
+   "cohort": "FY2009-2012",
+   "years": 10,
+   "competing_outcomes_pct": 2.59,
+   "payoffs_treated_as_censored_pct": 3.17
+  }
+ ],
+ "blank_2001_2016": 639,
+ "term_integrity": [
+  {
+   "program": "504",
+   "outcome": "charged off",
+   "loans": 7091,
+   "median_term_months": 240.0,
+   "whole_year_term_pct": 100.0,
+   "term_240_plus_pct": 95.1
+  },
+  {
+   "program": "504",
+   "outcome": "paid in full",
+   "loans": 64934,
+   "median_term_months": 240.0,
+   "whole_year_term_pct": 100.0,
+   "term_240_plus_pct": 95.3
+  },
+  {
+   "program": "7(a) term loans",
+   "outcome": "charged off",
+   "loans": 75832,
+   "median_term_months": 58.0,
+   "whole_year_term_pct": 10.2,
+   "term_240_plus_pct": 2.9
+  },
+  {
+   "program": "7(a) term loans",
+   "outcome": "paid in full",
+   "loans": 429629,
+   "median_term_months": 100.0,
+   "whole_year_term_pct": 83.0,
+   "term_240_plus_pct": 18.1
+  }
+ ],
+ "term_shortcut": [
+  {
+   "program": "7(a)",
+   "recorded_term": "240 months or more",
+   "loans": 71421,
+   "events": 2373,
+   "rate_pct": 3.32,
+   "ci_low": 3.19,
+   "ci_high": 3.46
+  },
+  {
+   "program": "7(a)",
+   "recorded_term": "Under 240 months",
+   "loans": 582160,
+   "events": 110509,
+   "rate_pct": 18.98,
+   "ci_low": 18.88,
+   "ci_high": 19.08
+  },
+  {
+   "program": "504",
+   "recorded_term": "240 months or more",
+   "loans": 70024,
+   "events": 7062,
+   "rate_pct": 10.09,
+   "ci_low": 9.86,
+   "ci_high": 10.31
+  },
+  {
+   "program": "504",
+   "recorded_term": "Under 240 months",
+   "loans": 3671,
+   "events": 365,
+   "rate_pct": 9.94,
+   "ci_low": 9.02,
+   "ci_high": 10.95
+  }
+ ],
+ "unique_on_published_traits_pct": 0.08,
+ "chargeoff": {
+  "1": {
+   "loans": 111283.0,
+   "events": 18.0,
+   "rate_pct": 0.02,
+   "ci_low": 0.01,
+   "ci_high": 0.03
+  },
+  "3": {
+   "loans": 103967.0,
+   "events": 991.0,
+   "rate_pct": 0.95,
+   "ci_low": 0.9,
+   "ci_high": 1.01
+  },
+  "5": {
+   "loans": 93824.0,
+   "events": 3191.0,
+   "rate_pct": 3.4,
+   "ci_low": 3.29,
+   "ci_high": 3.52
+  },
+  "10": {
+   "loans": 72972.0,
+   "events": 6366.0,
+   "rate_pct": 8.72,
+   "ci_low": 8.52,
+   "ci_high": 8.93
+  },
+  "15": {
+   "loans": 51391.0,
+   "events": 6576.0,
+   "rate_pct": 12.8,
+   "ci_low": 12.51,
+   "ci_high": 13.09
+  }
+ },
+ "early_payoff": {
+  "1": {
+   "loans": 96037.0,
+   "events": 868.0,
+   "rate_pct": 0.9,
+   "ci_low": 0.85,
+   "ci_high": 0.97
+  },
+  "3": {
+   "loans": 88721.0,
+   "events": 5938.0,
+   "rate_pct": 6.69,
+   "ci_low": 6.53,
+   "ci_high": 6.86
+  },
+  "5": {
+   "loans": 78578.0,
+   "events": 12949.0,
+   "rate_pct": 16.48,
+   "ci_low": 16.22,
+   "ci_high": 16.74
+  },
+  "10": {
+   "loans": 57726.0,
+   "events": 28456.0,
+   "rate_pct": 49.29,
+   "ci_low": 48.89,
+   "ci_high": 49.7
+  },
+  "15": {
+   "loans": 36145.0,
+   "events": 24081.0,
+   "rate_pct": 66.62,
+   "ci_low": 66.14,
+   "ci_high": 67.11
+  }
+ },
+ "by": {
+  "co_sector_1": {
+   "Accommodation (excl. food services)": {
+    "loans": 8127,
+    "events": 2,
+    "rate_pct": 0.02,
+    "ci_low": 0.01,
+    "ci_high": 0.09,
+    "note": "few events"
+   },
+   "Administrative and waste services": {
+    "loans": 3813,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "Agriculture and forestry": {
+    "loans": 829,
+    "events": 1,
+    "rate_pct": 0.12,
+    "ci_low": 0.02,
+    "ci_high": 0.68,
+    "note": "few events"
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 3711,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "Construction": {
+    "loans": 10597,
+    "events": 1,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.05,
+    "note": "few events"
+   },
+   "Education": {
+    "loans": 2019,
+    "events": 1,
+    "rate_pct": 0.05,
+    "ci_low": 0.01,
+    "ci_high": 0.28,
+    "note": "few events"
+   },
+   "Finance and insurance": {
+    "loans": 2766,
+    "events": 1,
+    "rate_pct": 0.04,
+    "ci_low": 0.01,
+    "ci_high": 0.2,
+    "note": "few events"
+   },
+   "Health care and social assistance": {
+    "loans": 20452,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.02,
+    "note": "few events"
+   },
+   "Information": {
+    "loans": 1157,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.33,
+    "note": "few events"
+   },
+   "Management of companies": {
+    "loans": 44,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 8.03,
+    "note": "few events"
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 15950,
+    "events": 4,
+    "rate_pct": 0.03,
+    "ci_low": 0.01,
+    "ci_high": 0.06,
+    "note": "few events"
+   },
+   "Mining, oil and gas": {
+    "loans": 144,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 2.6,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 12852,
+    "events": 7,
+    "rate_pct": 0.05,
+    "ci_low": 0.03,
+    "ci_high": 0.11,
+    "note": "few events"
+   },
+   "Professional services": {
+    "loans": 13313,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.03,
+    "note": "few events"
+   },
+   "Real estate and rental": {
+    "loans": 3783,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "Transportation and warehousing": {
+    "loans": 3263,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.12,
+    "note": "few events"
+   },
+   "Utilities": {
+    "loans": 99,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 3.74,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 8355,
+    "events": 1,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.07,
+    "note": "few events"
+   }
+  },
+  "co_sector_3": {
+   "Accommodation (excl. food services)": {
+    "loans": 7612,
+    "events": 180,
+    "rate_pct": 2.36,
+    "ci_low": 2.05,
+    "ci_high": 2.73,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 3541,
+    "events": 13,
+    "rate_pct": 0.37,
+    "ci_low": 0.21,
+    "ci_high": 0.63,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 778,
+    "events": 12,
+    "rate_pct": 1.54,
+    "ci_low": 0.88,
+    "ci_high": 2.68,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 3395,
+    "events": 53,
+    "rate_pct": 1.56,
+    "ci_low": 1.2,
+    "ci_high": 2.04,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 9671,
+    "events": 93,
+    "rate_pct": 0.96,
+    "ci_low": 0.79,
+    "ci_high": 1.18,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1842,
+    "events": 15,
+    "rate_pct": 0.81,
+    "ci_low": 0.49,
+    "ci_high": 1.34,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 2609,
+    "events": 49,
+    "rate_pct": 1.88,
+    "ci_low": 1.42,
+    "ci_high": 2.47,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 19077,
+    "events": 98,
+    "rate_pct": 0.51,
+    "ci_low": 0.42,
+    "ci_high": 0.63,
+    "note": ""
+   },
+   "Information": {
+    "loans": 1112,
+    "events": 12,
+    "rate_pct": 1.08,
+    "ci_low": 0.62,
+    "ci_high": 1.88,
+    "note": ""
+   },
+   "Management of companies": {
+    "loans": 38,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 9.18,
+    "note": "few events"
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 15189,
+    "events": 152,
+    "rate_pct": 1.0,
+    "ci_low": 0.85,
+    "ci_high": 1.17,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 134,
+    "events": 2,
+    "rate_pct": 1.49,
+    "ci_low": 0.41,
+    "ci_high": 5.28,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 11831,
+    "events": 138,
+    "rate_pct": 1.17,
+    "ci_low": 0.99,
+    "ci_high": 1.38,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 12593,
+    "events": 53,
+    "rate_pct": 0.42,
+    "ci_low": 0.32,
+    "ci_high": 0.55,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 3498,
+    "events": 52,
+    "rate_pct": 1.49,
+    "ci_low": 1.14,
+    "ci_high": 1.94,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 3024,
+    "events": 27,
+    "rate_pct": 0.89,
+    "ci_low": 0.61,
+    "ci_high": 1.3,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 89,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 4.14,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 7928,
+    "events": 42,
+    "rate_pct": 0.53,
+    "ci_low": 0.39,
+    "ci_high": 0.72,
+    "note": ""
+   }
+  },
+  "co_sector_5": {
+   "Accommodation (excl. food services)": {
+    "loans": 7160,
+    "events": 550,
+    "rate_pct": 7.68,
+    "ci_low": 7.09,
+    "ci_high": 8.32,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 3163,
+    "events": 71,
+    "rate_pct": 2.24,
+    "ci_low": 1.78,
+    "ci_high": 2.82,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 706,
+    "events": 26,
+    "rate_pct": 3.68,
+    "ci_low": 2.53,
+    "ci_high": 5.34,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 3053,
+    "events": 152,
+    "rate_pct": 4.98,
+    "ci_low": 4.26,
+    "ci_high": 5.81,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 8508,
+    "events": 338,
+    "rate_pct": 3.97,
+    "ci_low": 3.58,
+    "ci_high": 4.41,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1641,
+    "events": 39,
+    "rate_pct": 2.38,
+    "ci_low": 1.74,
+    "ci_high": 3.23,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 2347,
+    "events": 107,
+    "rate_pct": 4.56,
+    "ci_low": 3.79,
+    "ci_high": 5.48,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 17227,
+    "events": 343,
+    "rate_pct": 1.99,
+    "ci_low": 1.79,
+    "ci_high": 2.21,
+    "note": ""
+   },
+   "Information": {
+    "loans": 1029,
+    "events": 36,
+    "rate_pct": 3.5,
+    "ci_low": 2.54,
+    "ci_high": 4.81,
+    "note": ""
+   },
+   "Management of companies": {
+    "loans": 34,
+    "events": 1,
+    "rate_pct": 2.94,
+    "ci_low": 0.52,
+    "ci_high": 14.92,
+    "note": "few events"
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 13914,
+    "events": 509,
+    "rate_pct": 3.66,
+    "ci_low": 3.36,
+    "ci_high": 3.98,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 125,
+    "events": 3,
+    "rate_pct": 2.4,
+    "ci_low": 0.82,
+    "ci_high": 6.82,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 10576,
+    "events": 382,
+    "rate_pct": 3.61,
+    "ci_low": 3.27,
+    "ci_high": 3.98,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 11305,
+    "events": 245,
+    "rate_pct": 2.17,
+    "ci_low": 1.91,
+    "ci_high": 2.45,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 2979,
+    "events": 138,
+    "rate_pct": 4.63,
+    "ci_low": 3.93,
+    "ci_high": 5.45,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 2714,
+    "events": 65,
+    "rate_pct": 2.39,
+    "ci_low": 1.88,
+    "ci_high": 3.04,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 75,
+    "events": 1,
+    "rate_pct": 1.33,
+    "ci_low": 0.24,
+    "ci_high": 7.17,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 7264,
+    "events": 185,
+    "rate_pct": 2.55,
+    "ci_low": 2.21,
+    "ci_high": 2.93,
+    "note": ""
+   }
+  },
+  "co_sector_10": {
+   "Accommodation (excl. food services)": {
+    "loans": 5818,
+    "events": 1106,
+    "rate_pct": 19.01,
+    "ci_low": 18.02,
+    "ci_high": 20.04,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 2370,
+    "events": 152,
+    "rate_pct": 6.41,
+    "ci_low": 5.5,
+    "ci_high": 7.47,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 569,
+    "events": 47,
+    "rate_pct": 8.26,
+    "ci_low": 6.27,
+    "ci_high": 10.81,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 2284,
+    "events": 309,
+    "rate_pct": 13.53,
+    "ci_low": 12.19,
+    "ci_high": 14.99,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 6135,
+    "events": 660,
+    "rate_pct": 10.76,
+    "ci_low": 10.01,
+    "ci_high": 11.56,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1219,
+    "events": 84,
+    "rate_pct": 6.89,
+    "ci_low": 5.6,
+    "ci_high": 8.45,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 1810,
+    "events": 214,
+    "rate_pct": 11.82,
+    "ci_low": 10.42,
+    "ci_high": 13.39,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 13743,
+    "events": 722,
+    "rate_pct": 5.25,
+    "ci_low": 4.89,
+    "ci_high": 5.64,
+    "note": ""
+   },
+   "Information": {
+    "loans": 841,
+    "events": 74,
+    "rate_pct": 8.8,
+    "ci_low": 7.07,
+    "ci_high": 10.91,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 11233,
+    "events": 1006,
+    "rate_pct": 8.96,
+    "ci_low": 8.44,
+    "ci_high": 9.5,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 104,
+    "events": 7,
+    "rate_pct": 6.73,
+    "ci_low": 3.3,
+    "ci_high": 13.25,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 8010,
+    "events": 738,
+    "rate_pct": 9.21,
+    "ci_low": 8.6,
+    "ci_high": 9.87,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 8857,
+    "events": 485,
+    "rate_pct": 5.48,
+    "ci_low": 5.02,
+    "ci_high": 5.97,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 2006,
+    "events": 257,
+    "rate_pct": 12.81,
+    "ci_low": 11.42,
+    "ci_high": 14.35,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 2002,
+    "events": 129,
+    "rate_pct": 6.44,
+    "ci_low": 5.45,
+    "ci_high": 7.6,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 56,
+    "events": 2,
+    "rate_pct": 3.57,
+    "ci_low": 0.98,
+    "ci_high": 12.12,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 5887,
+    "events": 373,
+    "rate_pct": 6.34,
+    "ci_low": 5.74,
+    "ci_high": 6.99,
+    "note": ""
+   }
+  },
+  "co_sector_15": {
+   "Accommodation (excl. food services)": {
+    "loans": 4413,
+    "events": 1145,
+    "rate_pct": 25.95,
+    "ci_low": 24.67,
+    "ci_high": 27.26,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 1672,
+    "events": 156,
+    "rate_pct": 9.33,
+    "ci_low": 8.03,
+    "ci_high": 10.82,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 397,
+    "events": 44,
+    "rate_pct": 11.08,
+    "ci_low": 8.36,
+    "ci_high": 14.55,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 1627,
+    "events": 330,
+    "rate_pct": 20.28,
+    "ci_low": 18.4,
+    "ci_high": 22.31,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 4309,
+    "events": 675,
+    "rate_pct": 15.66,
+    "ci_low": 14.61,
+    "ci_high": 16.78,
+    "note": ""
+   },
+   "Education": {
+    "loans": 777,
+    "events": 83,
+    "rate_pct": 10.68,
+    "ci_low": 8.7,
+    "ci_high": 13.05,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 1320,
+    "events": 217,
+    "rate_pct": 16.44,
+    "ci_low": 14.54,
+    "ci_high": 18.54,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 9467,
+    "events": 759,
+    "rate_pct": 8.02,
+    "ci_low": 7.49,
+    "ci_high": 8.58,
+    "note": ""
+   },
+   "Information": {
+    "loans": 612,
+    "events": 81,
+    "rate_pct": 13.24,
+    "ci_low": 10.78,
+    "ci_high": 16.15,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 8034,
+    "events": 1012,
+    "rate_pct": 12.6,
+    "ci_low": 11.89,
+    "ci_high": 13.34,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 65,
+    "events": 7,
+    "rate_pct": 10.77,
+    "ci_low": 5.32,
+    "ci_high": 20.6,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 5713,
+    "events": 774,
+    "rate_pct": 13.55,
+    "ci_low": 12.69,
+    "ci_high": 14.46,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 6356,
+    "events": 509,
+    "rate_pct": 8.01,
+    "ci_low": 7.37,
+    "ci_high": 8.7,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 1180,
+    "events": 263,
+    "rate_pct": 22.29,
+    "ci_low": 20.01,
+    "ci_high": 24.75,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 1317,
+    "events": 136,
+    "rate_pct": 10.33,
+    "ci_low": 8.8,
+    "ci_high": 12.09,
+    "note": ""
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 4089,
+    "events": 382,
+    "rate_pct": 9.34,
+    "ci_low": 8.49,
+    "ci_high": 10.27,
+    "note": ""
+   }
+  },
+  "co_size_1": {
+   "$1M to $2M": {
+    "loans": 21750,
+    "events": 5,
+    "rate_pct": 0.02,
+    "ci_low": 0.01,
+    "ci_high": 0.05,
+    "note": "few events"
+   },
+   "$250k to $500k": {
+    "loans": 30057,
+    "events": 5,
+    "rate_pct": 0.02,
+    "ci_low": 0.01,
+    "ci_high": 0.04,
+    "note": "few events"
+   },
+   "$2M and over": {
+    "loans": 10701,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.04,
+    "note": "few events"
+   },
+   "$500k to $1M": {
+    "loans": 32122,
+    "events": 4,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.03,
+    "note": "few events"
+   },
+   "Under $250k": {
+    "loans": 16653,
+    "events": 4,
+    "rate_pct": 0.02,
+    "ci_low": 0.01,
+    "ci_high": 0.06,
+    "note": "few events"
+   }
+  },
+  "co_size_3": {
+   "$1M to $2M": {
+    "loans": 20275,
+    "events": 243,
+    "rate_pct": 1.2,
+    "ci_low": 1.06,
+    "ci_high": 1.36,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 28375,
+    "events": 197,
+    "rate_pct": 0.69,
+    "ci_low": 0.6,
+    "ci_high": 0.8,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 9594,
+    "events": 125,
+    "rate_pct": 1.3,
+    "ci_low": 1.09,
+    "ci_high": 1.55,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 30009,
+    "events": 299,
+    "rate_pct": 1.0,
+    "ci_low": 0.89,
+    "ci_high": 1.12,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 15714,
+    "events": 127,
+    "rate_pct": 0.81,
+    "ci_low": 0.68,
+    "ci_high": 0.96,
+    "note": ""
+   }
+  },
+  "co_size_5": {
+   "$1M to $2M": {
+    "loans": 18230,
+    "events": 799,
+    "rate_pct": 4.38,
+    "ci_low": 4.1,
+    "ci_high": 4.69,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 25785,
+    "events": 710,
+    "rate_pct": 2.75,
+    "ci_low": 2.56,
+    "ci_high": 2.96,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 8350,
+    "events": 397,
+    "rate_pct": 4.75,
+    "ci_low": 4.32,
+    "ci_high": 5.23,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 27125,
+    "events": 908,
+    "rate_pct": 3.35,
+    "ci_low": 3.14,
+    "ci_high": 3.57,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 14334,
+    "events": 377,
+    "rate_pct": 2.63,
+    "ci_low": 2.38,
+    "ci_high": 2.91,
+    "note": ""
+   }
+  },
+  "co_size_10": {
+   "$1M to $2M": {
+    "loans": 14354,
+    "events": 1596,
+    "rate_pct": 11.12,
+    "ci_low": 10.61,
+    "ci_high": 11.64,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 20335,
+    "events": 1491,
+    "rate_pct": 7.33,
+    "ci_low": 6.98,
+    "ci_high": 7.7,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 5775,
+    "events": 723,
+    "rate_pct": 12.52,
+    "ci_low": 11.69,
+    "ci_high": 13.4,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 21482,
+    "events": 1818,
+    "rate_pct": 8.46,
+    "ci_low": 8.1,
+    "ci_high": 8.84,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 11026,
+    "events": 738,
+    "rate_pct": 6.69,
+    "ci_low": 6.24,
+    "ci_high": 7.17,
+    "note": ""
+   }
+  },
+  "co_size_15": {
+   "$1M to $2M": {
+    "loans": 10564,
+    "events": 1632,
+    "rate_pct": 15.45,
+    "ci_low": 14.77,
+    "ci_high": 16.15,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 14317,
+    "events": 1568,
+    "rate_pct": 10.95,
+    "ci_low": 10.45,
+    "ci_high": 11.47,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 3735,
+    "events": 722,
+    "rate_pct": 19.33,
+    "ci_low": 18.1,
+    "ci_high": 20.63,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 15503,
+    "events": 1905,
+    "rate_pct": 12.29,
+    "ci_low": 11.78,
+    "ci_high": 12.81,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 7272,
+    "events": 749,
+    "rate_pct": 10.3,
+    "ci_low": 9.62,
+    "ci_high": 11.02,
+    "note": ""
+   }
+  },
+  "co_stage_1": {
+   "Change of ownership": {
+    "loans": 704,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.54,
+    "note": "few events"
+   },
+   "Existing": {
+    "loans": 61466,
+    "events": 12,
+    "rate_pct": 0.02,
+    "ci_low": 0.01,
+    "ci_high": 0.03,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 9238,
+    "events": 3,
+    "rate_pct": 0.03,
+    "ci_low": 0.01,
+    "ci_high": 0.1,
+    "note": "few events"
+   }
+  },
+  "co_stage_3": {
+   "Change of ownership": {
+    "loans": 407,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.94,
+    "note": "few events"
+   },
+   "Existing": {
+    "loans": 55580,
+    "events": 642,
+    "rate_pct": 1.16,
+    "ci_low": 1.07,
+    "ci_high": 1.25,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 8105,
+    "events": 168,
+    "rate_pct": 2.07,
+    "ci_low": 1.78,
+    "ci_high": 2.41,
+    "note": ""
+   }
+  },
+  "co_stage_5": {
+   "Change of ownership": {
+    "loans": 174,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 2.16,
+    "note": "few events"
+   },
+   "Existing": {
+    "loans": 46933,
+    "events": 2229,
+    "rate_pct": 4.75,
+    "ci_low": 4.56,
+    "ci_high": 4.95,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 6878,
+    "events": 511,
+    "rate_pct": 7.43,
+    "ci_low": 6.83,
+    "ci_high": 8.07,
+    "note": ""
+   }
+  },
+  "co_stage_10": {
+   "Existing": {
+    "loans": 35653,
+    "events": 4716,
+    "rate_pct": 13.23,
+    "ci_low": 12.88,
+    "ci_high": 13.58,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 5347,
+    "events": 1028,
+    "rate_pct": 19.23,
+    "ci_low": 18.19,
+    "ci_high": 20.3,
+    "note": ""
+   }
+  },
+  "co_stage_15": {
+   "Existing": {
+    "loans": 35614,
+    "events": 5079,
+    "rate_pct": 14.26,
+    "ci_low": 13.9,
+    "ci_high": 14.63,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 5337,
+    "events": 1117,
+    "rate_pct": 20.93,
+    "ci_low": 19.86,
+    "ci_high": 22.04,
+    "note": ""
+   }
+  },
+  "co_cohort_1": {
+   "FY2001-2004": {
+    "loans": 16200,
+    "events": 1,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.03,
+    "note": "few events"
+   },
+   "FY2005-2008": {
+    "loans": 24808,
+    "events": 14,
+    "rate_pct": 0.06,
+    "ci_low": 0.03,
+    "ci_high": 0.09,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 2,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.04,
+    "note": "few events"
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 1,
+    "rate_pct": 0.01,
+    "ci_low": 0.0,
+    "ci_high": 0.03,
+    "note": "few events"
+   },
+   "FY2017-2020": {
+    "loans": 16203,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.02,
+    "note": "few events"
+   },
+   "FY2021-2026": {
+    "loans": 18705,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.02,
+    "note": "few events"
+   }
+  },
+  "co_cohort_3": {
+   "FY2001-2004": {
+    "loans": 16200,
+    "events": 70,
+    "rate_pct": 0.43,
+    "ci_low": 0.34,
+    "ci_high": 0.55,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24808,
+    "events": 726,
+    "rate_pct": 2.93,
+    "ci_low": 2.72,
+    "ci_high": 3.14,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 115,
+    "rate_pct": 0.6,
+    "ci_low": 0.5,
+    "ci_high": 0.72,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 56,
+    "rate_pct": 0.34,
+    "ci_low": 0.26,
+    "ci_high": 0.45,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 16134,
+    "events": 16,
+    "rate_pct": 0.1,
+    "ci_low": 0.06,
+    "ci_high": 0.16,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 11458,
+    "events": 8,
+    "rate_pct": 0.07,
+    "ci_low": 0.04,
+    "ci_high": 0.14,
+    "note": "few events"
+   }
+  },
+  "co_cohort_5": {
+   "FY2001-2004": {
+    "loans": 16200,
+    "events": 282,
+    "rate_pct": 1.74,
+    "ci_low": 1.55,
+    "ci_high": 1.95,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24808,
+    "events": 2444,
+    "rate_pct": 9.85,
+    "ci_low": 9.49,
+    "ci_high": 10.23,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 314,
+    "rate_pct": 1.65,
+    "ci_low": 1.47,
+    "ci_high": 1.84,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 119,
+    "rate_pct": 0.73,
+    "ci_low": 0.61,
+    "ci_high": 0.87,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 15078,
+    "events": 30,
+    "rate_pct": 0.2,
+    "ci_low": 0.14,
+    "ci_high": 0.28,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 2371,
+    "events": 2,
+    "rate_pct": 0.08,
+    "ci_low": 0.02,
+    "ci_high": 0.31,
+    "note": "few events"
+   }
+  },
+  "co_cohort_10": {
+   "FY2001-2004": {
+    "loans": 16200,
+    "events": 1201,
+    "rate_pct": 7.41,
+    "ci_low": 7.02,
+    "ci_high": 7.83,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24808,
+    "events": 4543,
+    "rate_pct": 18.31,
+    "ci_low": 17.84,
+    "ci_high": 18.8,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19081,
+    "events": 495,
+    "rate_pct": 2.59,
+    "ci_low": 2.38,
+    "ci_high": 2.83,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 12883,
+    "events": 127,
+    "rate_pct": 0.99,
+    "ci_low": 0.83,
+    "ci_high": 1.17,
+    "note": ""
+   }
+  },
+  "co_cohort_15": {
+   "FY2001-2004": {
+    "loans": 16200,
+    "events": 1440,
+    "rate_pct": 8.89,
+    "ci_low": 8.46,
+    "ci_high": 9.34,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24759,
+    "events": 4756,
+    "rate_pct": 19.21,
+    "ci_low": 18.72,
+    "ci_high": 19.7,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 10432,
+    "events": 380,
+    "rate_pct": 3.64,
+    "ci_low": 3.3,
+    "ci_high": 4.02,
+    "note": ""
+   }
+  },
+  "co_approval_year_1": {
+   "2001": {
+    "loans": 3325,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.12,
+    "note": "few events"
+   },
+   "2002": {
+    "loans": 3424,
+    "events": 1,
+    "rate_pct": 0.03,
+    "ci_low": 0.01,
+    "ci_high": 0.17,
+    "note": "few events"
+   },
+   "2003": {
+    "loans": 4291,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.09,
+    "note": "few events"
+   },
+   "2004": {
+    "loans": 5160,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.07,
+    "note": "few events"
+   },
+   "2005": {
+    "loans": 5852,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.07,
+    "note": "few events"
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 1,
+    "rate_pct": 0.02,
+    "ci_low": 0.0,
+    "ci_high": 0.09,
+    "note": "few events"
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 6,
+    "rate_pct": 0.09,
+    "ci_low": 0.04,
+    "ci_high": 0.19,
+    "note": "few events"
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 7,
+    "rate_pct": 0.12,
+    "ci_low": 0.06,
+    "ci_high": 0.26,
+    "note": "few events"
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 1,
+    "rate_pct": 0.02,
+    "ci_low": 0.0,
+    "ci_high": 0.13,
+    "note": "few events"
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 1,
+    "rate_pct": 0.02,
+    "ci_low": 0.0,
+    "ci_high": 0.11,
+    "note": "few events"
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.08,
+    "note": "few events"
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.08,
+    "note": "few events"
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 1,
+    "rate_pct": 0.02,
+    "ci_low": 0.0,
+    "ci_high": 0.11,
+    "note": "few events"
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2017": {
+    "loans": 3858,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2018": {
+    "loans": 3812,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2019": {
+    "loans": 4027,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2020": {
+    "loans": 4506,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.09,
+    "note": "few events"
+   },
+   "2021": {
+    "loans": 5915,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.06,
+    "note": "few events"
+   },
+   "2022": {
+    "loans": 5263,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.07,
+    "note": "few events"
+   },
+   "2023": {
+    "loans": 3249,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.12,
+    "note": "few events"
+   },
+   "2024": {
+    "loans": 2741,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.14,
+    "note": "few events"
+   },
+   "2025": {
+    "loans": 1537,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.25,
+    "note": "few events"
+   }
+  },
+  "co_approval_year_3": {
+   "2001": {
+    "loans": 3325,
+    "events": 23,
+    "rate_pct": 0.69,
+    "ci_low": 0.46,
+    "ci_high": 1.04,
+    "note": ""
+   },
+   "2002": {
+    "loans": 3424,
+    "events": 14,
+    "rate_pct": 0.41,
+    "ci_low": 0.24,
+    "ci_high": 0.69,
+    "note": ""
+   },
+   "2003": {
+    "loans": 4291,
+    "events": 12,
+    "rate_pct": 0.28,
+    "ci_low": 0.16,
+    "ci_high": 0.49,
+    "note": ""
+   },
+   "2004": {
+    "loans": 5160,
+    "events": 21,
+    "rate_pct": 0.41,
+    "ci_low": 0.27,
+    "ci_high": 0.62,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5852,
+    "events": 81,
+    "rate_pct": 1.38,
+    "ci_low": 1.12,
+    "ci_high": 1.72,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 173,
+    "rate_pct": 2.71,
+    "ci_low": 2.34,
+    "ci_high": 3.13,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 257,
+    "rate_pct": 3.72,
+    "ci_low": 3.3,
+    "ci_high": 4.2,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 215,
+    "rate_pct": 3.8,
+    "ci_low": 3.33,
+    "ci_high": 4.33,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 53,
+    "rate_pct": 1.25,
+    "ci_low": 0.95,
+    "ci_high": 1.63,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 32,
+    "rate_pct": 0.62,
+    "ci_low": 0.44,
+    "ci_high": 0.88,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 16,
+    "rate_pct": 0.32,
+    "ci_low": 0.19,
+    "ci_high": 0.51,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 14,
+    "rate_pct": 0.3,
+    "ci_low": 0.18,
+    "ci_high": 0.51,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 21,
+    "rate_pct": 0.43,
+    "ci_low": 0.28,
+    "ci_high": 0.65,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 11,
+    "rate_pct": 0.29,
+    "ci_low": 0.16,
+    "ci_high": 0.52,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 9,
+    "rate_pct": 0.24,
+    "ci_low": 0.13,
+    "ci_high": 0.46,
+    "note": "few events"
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 15,
+    "rate_pct": 0.39,
+    "ci_low": 0.23,
+    "ci_high": 0.64,
+    "note": ""
+   },
+   "2017": {
+    "loans": 3858,
+    "events": 9,
+    "rate_pct": 0.23,
+    "ci_low": 0.12,
+    "ci_high": 0.44,
+    "note": "few events"
+   },
+   "2018": {
+    "loans": 3811,
+    "events": 3,
+    "rate_pct": 0.08,
+    "ci_low": 0.03,
+    "ci_high": 0.23,
+    "note": "few events"
+   },
+   "2019": {
+    "loans": 4011,
+    "events": 3,
+    "rate_pct": 0.07,
+    "ci_low": 0.03,
+    "ci_high": 0.22,
+    "note": "few events"
+   },
+   "2020": {
+    "loans": 4454,
+    "events": 1,
+    "rate_pct": 0.02,
+    "ci_low": 0.0,
+    "ci_high": 0.13,
+    "note": "few events"
+   },
+   "2021": {
+    "loans": 5675,
+    "events": 3,
+    "rate_pct": 0.05,
+    "ci_low": 0.02,
+    "ci_high": 0.16,
+    "note": "few events"
+   },
+   "2022": {
+    "loans": 4435,
+    "events": 3,
+    "rate_pct": 0.07,
+    "ci_low": 0.02,
+    "ci_high": 0.2,
+    "note": "few events"
+   },
+   "2023": {
+    "loans": 1348,
+    "events": 2,
+    "rate_pct": 0.15,
+    "ci_low": 0.04,
+    "ci_high": 0.54,
+    "note": "few events"
+   }
+  },
+  "co_approval_year_5": {
+   "2001": {
+    "loans": 3325,
+    "events": 59,
+    "rate_pct": 1.77,
+    "ci_low": 1.38,
+    "ci_high": 2.28,
+    "note": ""
+   },
+   "2002": {
+    "loans": 3424,
+    "events": 34,
+    "rate_pct": 0.99,
+    "ci_low": 0.71,
+    "ci_high": 1.38,
+    "note": ""
+   },
+   "2003": {
+    "loans": 4291,
+    "events": 68,
+    "rate_pct": 1.58,
+    "ci_low": 1.25,
+    "ci_high": 2.0,
+    "note": ""
+   },
+   "2004": {
+    "loans": 5160,
+    "events": 121,
+    "rate_pct": 2.34,
+    "ci_low": 1.97,
+    "ci_high": 2.79,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5852,
+    "events": 309,
+    "rate_pct": 5.28,
+    "ci_low": 4.74,
+    "ci_high": 5.88,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 637,
+    "rate_pct": 9.96,
+    "ci_low": 9.25,
+    "ci_high": 10.72,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 879,
+    "rate_pct": 12.73,
+    "ci_low": 11.97,
+    "ci_high": 13.54,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 619,
+    "rate_pct": 10.94,
+    "ci_low": 10.15,
+    "ci_high": 11.78,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 148,
+    "rate_pct": 3.48,
+    "ci_low": 2.97,
+    "ci_high": 4.08,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 78,
+    "rate_pct": 1.52,
+    "ci_low": 1.22,
+    "ci_high": 1.89,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 50,
+    "rate_pct": 0.99,
+    "ci_low": 0.75,
+    "ci_high": 1.3,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 38,
+    "rate_pct": 0.82,
+    "ci_low": 0.6,
+    "ci_high": 1.12,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 35,
+    "rate_pct": 0.71,
+    "ci_low": 0.51,
+    "ci_high": 0.99,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 29,
+    "rate_pct": 0.77,
+    "ci_low": 0.54,
+    "ci_high": 1.1,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 27,
+    "rate_pct": 0.73,
+    "ci_low": 0.5,
+    "ci_high": 1.06,
+    "note": ""
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 28,
+    "rate_pct": 0.72,
+    "ci_low": 0.5,
+    "ci_high": 1.04,
+    "note": ""
+   },
+   "2017": {
+    "loans": 3846,
+    "events": 17,
+    "rate_pct": 0.44,
+    "ci_low": 0.28,
+    "ci_high": 0.71,
+    "note": ""
+   },
+   "2018": {
+    "loans": 3740,
+    "events": 7,
+    "rate_pct": 0.19,
+    "ci_low": 0.09,
+    "ci_high": 0.39,
+    "note": "few events"
+   },
+   "2019": {
+    "loans": 3778,
+    "events": 6,
+    "rate_pct": 0.16,
+    "ci_low": 0.07,
+    "ci_high": 0.35,
+    "note": "few events"
+   },
+   "2020": {
+    "loans": 3714,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.1,
+    "note": "few events"
+   },
+   "2021": {
+    "loans": 2371,
+    "events": 2,
+    "rate_pct": 0.08,
+    "ci_low": 0.02,
+    "ci_high": 0.31,
+    "note": "few events"
+   }
+  },
+  "co_approval_year_10": {
+   "2001": {
+    "loans": 3325,
+    "events": 200,
+    "rate_pct": 6.02,
+    "ci_low": 5.26,
+    "ci_high": 6.88,
+    "note": ""
+   },
+   "2002": {
+    "loans": 3424,
+    "events": 178,
+    "rate_pct": 5.2,
+    "ci_low": 4.5,
+    "ci_high": 5.99,
+    "note": ""
+   },
+   "2003": {
+    "loans": 4291,
+    "events": 284,
+    "rate_pct": 6.62,
+    "ci_low": 5.91,
+    "ci_high": 7.4,
+    "note": ""
+   },
+   "2004": {
+    "loans": 5160,
+    "events": 539,
+    "rate_pct": 10.45,
+    "ci_low": 9.64,
+    "ci_high": 11.31,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5852,
+    "events": 884,
+    "rate_pct": 15.11,
+    "ci_low": 14.21,
+    "ci_high": 16.05,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 1305,
+    "rate_pct": 20.41,
+    "ci_low": 19.44,
+    "ci_high": 21.42,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 1473,
+    "rate_pct": 21.34,
+    "ci_low": 20.39,
+    "ci_high": 22.32,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 881,
+    "rate_pct": 15.57,
+    "ci_low": 14.65,
+    "ci_high": 16.54,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 230,
+    "rate_pct": 5.41,
+    "ci_low": 4.77,
+    "ci_high": 6.13,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 124,
+    "rate_pct": 2.42,
+    "ci_low": 2.03,
+    "ci_high": 2.87,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 67,
+    "rate_pct": 1.32,
+    "ci_low": 1.04,
+    "ci_high": 1.68,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4639,
+    "events": 74,
+    "rate_pct": 1.6,
+    "ci_low": 1.27,
+    "ci_high": 2.0,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4886,
+    "events": 46,
+    "rate_pct": 0.94,
+    "ci_low": 0.71,
+    "ci_high": 1.25,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3605,
+    "events": 37,
+    "rate_pct": 1.03,
+    "ci_low": 0.75,
+    "ci_high": 1.41,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3000,
+    "events": 36,
+    "rate_pct": 1.2,
+    "ci_low": 0.87,
+    "ci_high": 1.66,
+    "note": ""
+   },
+   "2016": {
+    "loans": 1392,
+    "events": 8,
+    "rate_pct": 0.57,
+    "ci_low": 0.29,
+    "ci_high": 1.13,
+    "note": "few events"
+   }
+  },
+  "co_approval_year_15": {
+   "2001": {
+    "loans": 3325,
+    "events": 268,
+    "rate_pct": 8.06,
+    "ci_low": 7.18,
+    "ci_high": 9.03,
+    "note": ""
+   },
+   "2002": {
+    "loans": 3424,
+    "events": 239,
+    "rate_pct": 6.98,
+    "ci_low": 6.17,
+    "ci_high": 7.88,
+    "note": ""
+   },
+   "2003": {
+    "loans": 4291,
+    "events": 339,
+    "rate_pct": 7.9,
+    "ci_low": 7.13,
+    "ci_high": 8.75,
+    "note": ""
+   },
+   "2004": {
+    "loans": 5160,
+    "events": 594,
+    "rate_pct": 11.51,
+    "ci_low": 10.67,
+    "ci_high": 12.41,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5852,
+    "events": 947,
+    "rate_pct": 16.18,
+    "ci_low": 15.26,
+    "ci_high": 17.15,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 1365,
+    "rate_pct": 21.35,
+    "ci_low": 20.36,
+    "ci_high": 22.37,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6903,
+    "events": 1519,
+    "rate_pct": 22.0,
+    "ci_low": 21.04,
+    "ci_high": 23.0,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5610,
+    "events": 925,
+    "rate_pct": 16.49,
+    "ci_low": 15.54,
+    "ci_high": 17.48,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4083,
+    "events": 238,
+    "rate_pct": 5.83,
+    "ci_low": 5.15,
+    "ci_high": 6.59,
+    "note": ""
+   },
+   "2010": {
+    "loans": 4432,
+    "events": 117,
+    "rate_pct": 2.64,
+    "ci_low": 2.21,
+    "ci_high": 3.15,
+    "note": ""
+   },
+   "2011": {
+    "loans": 1917,
+    "events": 25,
+    "rate_pct": 1.3,
+    "ci_low": 0.88,
+    "ci_high": 1.92,
+    "note": ""
+   }
+  },
+  "ep_sector_1": {
+   "Accommodation (excl. food services)": {
+    "loans": 6762,
+    "events": 66,
+    "rate_pct": 0.98,
+    "ci_low": 0.77,
+    "ci_high": 1.24,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 3328,
+    "events": 28,
+    "rate_pct": 0.84,
+    "ci_low": 0.58,
+    "ci_high": 1.21,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 678,
+    "events": 6,
+    "rate_pct": 0.88,
+    "ci_low": 0.41,
+    "ci_high": 1.92,
+    "note": "few events"
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 3150,
+    "events": 30,
+    "rate_pct": 0.95,
+    "ci_low": 0.67,
+    "ci_high": 1.36,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 9312,
+    "events": 93,
+    "rate_pct": 1.0,
+    "ci_low": 0.82,
+    "ci_high": 1.22,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1800,
+    "events": 11,
+    "rate_pct": 0.61,
+    "ci_low": 0.34,
+    "ci_high": 1.09,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 2383,
+    "events": 20,
+    "rate_pct": 0.84,
+    "ci_low": 0.54,
+    "ci_high": 1.29,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 18299,
+    "events": 104,
+    "rate_pct": 0.57,
+    "ci_low": 0.47,
+    "ci_high": 0.69,
+    "note": ""
+   },
+   "Information": {
+    "loans": 971,
+    "events": 12,
+    "rate_pct": 1.24,
+    "ci_low": 0.71,
+    "ci_high": 2.15,
+    "note": ""
+   },
+   "Management of companies": {
+    "loans": 32,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 10.72,
+    "note": "few events"
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 13271,
+    "events": 139,
+    "rate_pct": 1.05,
+    "ci_low": 0.89,
+    "ci_high": 1.24,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 130,
+    "events": 5,
+    "rate_pct": 3.85,
+    "ci_low": 1.65,
+    "ci_high": 8.69,
+    "note": "few events"
+   },
+   "Other services": {
+    "loans": 11029,
+    "events": 117,
+    "rate_pct": 1.06,
+    "ci_low": 0.89,
+    "ci_high": 1.27,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 11576,
+    "events": 91,
+    "rate_pct": 0.79,
+    "ci_low": 0.64,
+    "ci_high": 0.96,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 3440,
+    "events": 48,
+    "rate_pct": 1.4,
+    "ci_low": 1.05,
+    "ci_high": 1.85,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 2828,
+    "events": 42,
+    "rate_pct": 1.49,
+    "ci_low": 1.1,
+    "ci_high": 2.0,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 92,
+    "events": 1,
+    "rate_pct": 1.09,
+    "ci_low": 0.19,
+    "ci_high": 5.9,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 6947,
+    "events": 55,
+    "rate_pct": 0.79,
+    "ci_low": 0.61,
+    "ci_high": 1.03,
+    "note": ""
+   }
+  },
+  "ep_sector_3": {
+   "Accommodation (excl. food services)": {
+    "loans": 6247,
+    "events": 534,
+    "rate_pct": 8.55,
+    "ci_low": 7.88,
+    "ci_high": 9.27,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 3056,
+    "events": 220,
+    "rate_pct": 7.2,
+    "ci_low": 6.34,
+    "ci_high": 8.17,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 627,
+    "events": 35,
+    "rate_pct": 5.58,
+    "ci_low": 4.04,
+    "ci_high": 7.66,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 2834,
+    "events": 168,
+    "rate_pct": 5.93,
+    "ci_low": 5.12,
+    "ci_high": 6.86,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 8386,
+    "events": 566,
+    "rate_pct": 6.75,
+    "ci_low": 6.23,
+    "ci_high": 7.31,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1623,
+    "events": 84,
+    "rate_pct": 5.18,
+    "ci_low": 4.2,
+    "ci_high": 6.36,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 2226,
+    "events": 125,
+    "rate_pct": 5.62,
+    "ci_low": 4.73,
+    "ci_high": 6.65,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 16924,
+    "events": 837,
+    "rate_pct": 4.95,
+    "ci_low": 4.63,
+    "ci_high": 5.28,
+    "note": ""
+   },
+   "Information": {
+    "loans": 926,
+    "events": 73,
+    "rate_pct": 7.88,
+    "ci_low": 6.32,
+    "ci_high": 9.8,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 12510,
+    "events": 870,
+    "rate_pct": 6.95,
+    "ci_low": 6.52,
+    "ci_high": 7.41,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 120,
+    "events": 15,
+    "rate_pct": 12.5,
+    "ci_low": 7.72,
+    "ci_high": 19.6,
+    "note": ""
+   },
+   "Other services": {
+    "loans": 10008,
+    "events": 618,
+    "rate_pct": 6.18,
+    "ci_low": 5.72,
+    "ci_high": 6.66,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 10856,
+    "events": 628,
+    "rate_pct": 5.78,
+    "ci_low": 5.36,
+    "ci_high": 6.24,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 3155,
+    "events": 360,
+    "rate_pct": 11.41,
+    "ci_low": 10.35,
+    "ci_high": 12.57,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 2589,
+    "events": 232,
+    "rate_pct": 8.96,
+    "ci_low": 7.92,
+    "ci_high": 10.12,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 82,
+    "events": 8,
+    "rate_pct": 9.76,
+    "ci_low": 5.03,
+    "ci_high": 18.09,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 6520,
+    "events": 563,
+    "rate_pct": 8.63,
+    "ci_low": 7.98,
+    "ci_high": 9.34,
+    "note": ""
+   }
+  },
+  "ep_sector_5": {
+   "Accommodation (excl. food services)": {
+    "loans": 5795,
+    "events": 1092,
+    "rate_pct": 18.84,
+    "ci_low": 17.86,
+    "ci_high": 19.87,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 2678,
+    "events": 455,
+    "rate_pct": 16.99,
+    "ci_low": 15.62,
+    "ci_high": 18.46,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 555,
+    "events": 88,
+    "rate_pct": 15.86,
+    "ci_low": 13.05,
+    "ci_high": 19.13,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 2492,
+    "events": 383,
+    "rate_pct": 15.37,
+    "ci_low": 14.01,
+    "ci_high": 16.84,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 7223,
+    "events": 1206,
+    "rate_pct": 16.7,
+    "ci_low": 15.85,
+    "ci_high": 17.57,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1422,
+    "events": 186,
+    "rate_pct": 13.08,
+    "ci_low": 11.43,
+    "ci_high": 14.93,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 1964,
+    "events": 291,
+    "rate_pct": 14.82,
+    "ci_low": 13.31,
+    "ci_high": 16.46,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 15074,
+    "events": 2059,
+    "rate_pct": 13.66,
+    "ci_low": 13.12,
+    "ci_high": 14.22,
+    "note": ""
+   },
+   "Information": {
+    "loans": 843,
+    "events": 164,
+    "rate_pct": 19.45,
+    "ci_low": 16.92,
+    "ci_high": 22.26,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 11235,
+    "events": 1929,
+    "rate_pct": 17.17,
+    "ci_low": 16.48,
+    "ci_high": 17.88,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 111,
+    "events": 23,
+    "rate_pct": 20.72,
+    "ci_low": 14.22,
+    "ci_high": 29.18,
+    "note": ""
+   },
+   "Other services": {
+    "loans": 8753,
+    "events": 1234,
+    "rate_pct": 14.1,
+    "ci_low": 13.38,
+    "ci_high": 14.84,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 9568,
+    "events": 1526,
+    "rate_pct": 15.95,
+    "ci_low": 15.23,
+    "ci_high": 16.7,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 2636,
+    "events": 596,
+    "rate_pct": 22.61,
+    "ci_low": 21.05,
+    "ci_high": 24.25,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 2279,
+    "events": 470,
+    "rate_pct": 20.62,
+    "ci_low": 19.01,
+    "ci_high": 22.33,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 68,
+    "events": 7,
+    "rate_pct": 10.29,
+    "ci_low": 5.08,
+    "ci_high": 19.76,
+    "note": "few events"
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 5856,
+    "events": 1235,
+    "rate_pct": 21.09,
+    "ci_low": 20.06,
+    "ci_high": 22.15,
+    "note": ""
+   }
+  },
+  "ep_sector_10": {
+   "Accommodation (excl. food services)": {
+    "loans": 4453,
+    "events": 2054,
+    "rate_pct": 46.13,
+    "ci_low": 44.67,
+    "ci_high": 47.59,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 1885,
+    "events": 968,
+    "rate_pct": 51.35,
+    "ci_low": 49.1,
+    "ci_high": 53.6,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 418,
+    "events": 185,
+    "rate_pct": 44.26,
+    "ci_low": 39.57,
+    "ci_high": 49.05,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 1723,
+    "events": 776,
+    "rate_pct": 45.04,
+    "ci_low": 42.7,
+    "ci_high": 47.4,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 4850,
+    "events": 2369,
+    "rate_pct": 48.85,
+    "ci_low": 47.44,
+    "ci_high": 50.25,
+    "note": ""
+   },
+   "Education": {
+    "loans": 1000,
+    "events": 440,
+    "rate_pct": 44.0,
+    "ci_low": 40.95,
+    "ci_high": 47.09,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 1427,
+    "events": 692,
+    "rate_pct": 48.49,
+    "ci_low": 45.91,
+    "ci_high": 51.09,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 11590,
+    "events": 5380,
+    "rate_pct": 46.42,
+    "ci_low": 45.51,
+    "ci_high": 47.33,
+    "note": ""
+   },
+   "Information": {
+    "loans": 655,
+    "events": 346,
+    "rate_pct": 52.82,
+    "ci_low": 49.0,
+    "ci_high": 56.62,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 8554,
+    "events": 4480,
+    "rate_pct": 52.37,
+    "ci_low": 51.31,
+    "ci_high": 53.43,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 90,
+    "events": 50,
+    "rate_pct": 55.56,
+    "ci_low": 45.27,
+    "ci_high": 65.38,
+    "note": ""
+   },
+   "Other services": {
+    "loans": 6187,
+    "events": 2687,
+    "rate_pct": 43.43,
+    "ci_low": 42.2,
+    "ci_high": 44.67,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 7120,
+    "events": 3768,
+    "rate_pct": 52.92,
+    "ci_low": 51.76,
+    "ci_high": 54.08,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 1663,
+    "events": 834,
+    "rate_pct": 50.15,
+    "ci_low": 47.75,
+    "ci_high": 52.55,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 1567,
+    "events": 813,
+    "rate_pct": 51.88,
+    "ci_low": 49.41,
+    "ci_high": 54.35,
+    "note": ""
+   },
+   "Utilities": {
+    "loans": 49,
+    "events": 15,
+    "rate_pct": 30.61,
+    "ci_low": 19.52,
+    "ci_high": 44.53,
+    "note": ""
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 4479,
+    "events": 2592,
+    "rate_pct": 57.87,
+    "ci_low": 56.42,
+    "ci_high": 59.31,
+    "note": ""
+   }
+  },
+  "ep_sector_15": {
+   "Accommodation (excl. food services)": {
+    "loans": 3048,
+    "events": 1743,
+    "rate_pct": 57.19,
+    "ci_low": 55.42,
+    "ci_high": 58.93,
+    "note": ""
+   },
+   "Administrative and waste services": {
+    "loans": 1187,
+    "events": 827,
+    "rate_pct": 69.67,
+    "ci_low": 67.0,
+    "ci_high": 72.22,
+    "note": ""
+   },
+   "Agriculture and forestry": {
+    "loans": 246,
+    "events": 159,
+    "rate_pct": 64.63,
+    "ci_low": 58.48,
+    "ci_high": 70.34,
+    "note": ""
+   },
+   "Arts, entertainment and recreation": {
+    "loans": 1066,
+    "events": 639,
+    "rate_pct": 59.94,
+    "ci_low": 56.97,
+    "ci_high": 62.84,
+    "note": ""
+   },
+   "Construction": {
+    "loans": 3024,
+    "events": 1941,
+    "rate_pct": 64.19,
+    "ci_low": 62.46,
+    "ci_high": 65.88,
+    "note": ""
+   },
+   "Education": {
+    "loans": 558,
+    "events": 371,
+    "rate_pct": 66.49,
+    "ci_low": 62.47,
+    "ci_high": 70.28,
+    "note": ""
+   },
+   "Finance and insurance": {
+    "loans": 937,
+    "events": 609,
+    "rate_pct": 64.99,
+    "ci_low": 61.88,
+    "ci_high": 67.98,
+    "note": ""
+   },
+   "Health care and social assistance": {
+    "loans": 7314,
+    "events": 4975,
+    "rate_pct": 68.02,
+    "ci_low": 66.94,
+    "ci_high": 69.08,
+    "note": ""
+   },
+   "Information": {
+    "loans": 426,
+    "events": 282,
+    "rate_pct": 66.2,
+    "ci_low": 61.58,
+    "ci_high": 70.53,
+    "note": ""
+   },
+   "Manufacturing (excl. food)": {
+    "loans": 5355,
+    "events": 3629,
+    "rate_pct": 67.77,
+    "ci_low": 66.5,
+    "ci_high": 69.01,
+    "note": ""
+   },
+   "Mining, oil and gas": {
+    "loans": 51,
+    "events": 36,
+    "rate_pct": 70.59,
+    "ci_low": 57.0,
+    "ci_high": 81.29,
+    "note": ""
+   },
+   "Other services": {
+    "loans": 3890,
+    "events": 2397,
+    "rate_pct": 61.62,
+    "ci_low": 60.08,
+    "ci_high": 63.14,
+    "note": ""
+   },
+   "Professional services": {
+    "loans": 4619,
+    "events": 3394,
+    "rate_pct": 73.48,
+    "ci_low": 72.19,
+    "ci_high": 74.73,
+    "note": ""
+   },
+   "Real estate and rental": {
+    "loans": 837,
+    "events": 489,
+    "rate_pct": 58.42,
+    "ci_low": 55.05,
+    "ci_high": 61.72,
+    "note": ""
+   },
+   "Transportation and warehousing": {
+    "loans": 882,
+    "events": 598,
+    "rate_pct": 67.8,
+    "ci_low": 64.65,
+    "ci_high": 70.8,
+    "note": ""
+   },
+   "Wholesale (excl. grocery)": {
+    "loans": 2681,
+    "events": 1978,
+    "rate_pct": 73.78,
+    "ci_low": 72.08,
+    "ci_high": 75.41,
+    "note": ""
+   }
+  },
+  "ep_size_1": {
+   "$1M to $2M": {
+    "loans": 18546,
+    "events": 193,
+    "rate_pct": 1.04,
+    "ci_low": 0.9,
+    "ci_high": 1.2,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 25677,
+    "events": 180,
+    "rate_pct": 0.7,
+    "ci_low": 0.61,
+    "ci_high": 0.81,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 9929,
+    "events": 142,
+    "rate_pct": 1.43,
+    "ci_low": 1.21,
+    "ci_high": 1.68,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 27406,
+    "events": 243,
+    "rate_pct": 0.89,
+    "ci_low": 0.78,
+    "ci_high": 1.0,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 14479,
+    "events": 110,
+    "rate_pct": 0.76,
+    "ci_low": 0.63,
+    "ci_high": 0.91,
+    "note": ""
+   }
+  },
+  "ep_size_3": {
+   "$1M to $2M": {
+    "loans": 17071,
+    "events": 1314,
+    "rate_pct": 7.7,
+    "ci_low": 7.31,
+    "ci_high": 8.11,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 23995,
+    "events": 1340,
+    "rate_pct": 5.58,
+    "ci_low": 5.3,
+    "ci_high": 5.88,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 8822,
+    "events": 901,
+    "rate_pct": 10.21,
+    "ci_low": 9.6,
+    "ci_high": 10.86,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 25293,
+    "events": 1582,
+    "rate_pct": 6.25,
+    "ci_low": 5.96,
+    "ci_high": 6.56,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 13540,
+    "events": 801,
+    "rate_pct": 5.92,
+    "ci_low": 5.53,
+    "ci_high": 6.33,
+    "note": ""
+   }
+  },
+  "ep_size_5": {
+   "$1M to $2M": {
+    "loans": 15026,
+    "events": 2728,
+    "rate_pct": 18.16,
+    "ci_low": 17.55,
+    "ci_high": 18.78,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 21405,
+    "events": 3098,
+    "rate_pct": 14.47,
+    "ci_low": 14.01,
+    "ci_high": 14.95,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 7578,
+    "events": 1751,
+    "rate_pct": 23.11,
+    "ci_low": 22.17,
+    "ci_high": 24.07,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 22409,
+    "events": 3574,
+    "rate_pct": 15.95,
+    "ci_low": 15.48,
+    "ci_high": 16.43,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 12160,
+    "events": 1798,
+    "rate_pct": 14.79,
+    "ci_low": 14.17,
+    "ci_high": 15.43,
+    "note": ""
+   }
+  },
+  "ep_size_10": {
+   "$1M to $2M": {
+    "loans": 11150,
+    "events": 5905,
+    "rate_pct": 52.96,
+    "ci_low": 52.03,
+    "ci_high": 53.88,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 15955,
+    "events": 7370,
+    "rate_pct": 46.19,
+    "ci_low": 45.42,
+    "ci_high": 46.97,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 5003,
+    "events": 2821,
+    "rate_pct": 56.39,
+    "ci_low": 55.01,
+    "ci_high": 57.75,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 16766,
+    "events": 8330,
+    "rate_pct": 49.68,
+    "ci_low": 48.93,
+    "ci_high": 50.44,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 8852,
+    "events": 4030,
+    "rate_pct": 45.53,
+    "ci_low": 44.49,
+    "ci_high": 46.57,
+    "note": ""
+   }
+  },
+  "ep_size_15": {
+   "$1M to $2M": {
+    "loans": 7360,
+    "events": 5046,
+    "rate_pct": 68.56,
+    "ci_low": 67.49,
+    "ci_high": 69.61,
+    "note": ""
+   },
+   "$250k to $500k": {
+    "loans": 9937,
+    "events": 6512,
+    "rate_pct": 65.53,
+    "ci_low": 64.59,
+    "ci_high": 66.46,
+    "note": ""
+   },
+   "$2M and over": {
+    "loans": 2963,
+    "events": 2009,
+    "rate_pct": 67.8,
+    "ci_low": 66.1,
+    "ci_high": 69.46,
+    "note": ""
+   },
+   "$500k to $1M": {
+    "loans": 10787,
+    "events": 7305,
+    "rate_pct": 67.72,
+    "ci_low": 66.83,
+    "ci_high": 68.6,
+    "note": ""
+   },
+   "Under $250k": {
+    "loans": 5098,
+    "events": 3209,
+    "rate_pct": 62.95,
+    "ci_low": 61.61,
+    "ci_high": 64.26,
+    "note": ""
+   }
+  },
+  "ep_stage_1": {
+   "Change of ownership": {
+    "loans": 704,
+    "events": 7,
+    "rate_pct": 0.99,
+    "ci_low": 0.48,
+    "ci_high": 2.04,
+    "note": "few events"
+   },
+   "Existing": {
+    "loans": 48385,
+    "events": 454,
+    "rate_pct": 0.94,
+    "ci_low": 0.86,
+    "ci_high": 1.03,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 7076,
+    "events": 106,
+    "rate_pct": 1.5,
+    "ci_low": 1.24,
+    "ci_high": 1.81,
+    "note": ""
+   }
+  },
+  "ep_stage_3": {
+   "Change of ownership": {
+    "loans": 407,
+    "events": 31,
+    "rate_pct": 7.62,
+    "ci_low": 5.42,
+    "ci_high": 10.61,
+    "note": ""
+   },
+   "Existing": {
+    "loans": 42499,
+    "events": 2354,
+    "rate_pct": 5.54,
+    "ci_low": 5.33,
+    "ci_high": 5.76,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 5943,
+    "events": 459,
+    "rate_pct": 7.72,
+    "ci_low": 7.07,
+    "ci_high": 8.43,
+    "note": ""
+   }
+  },
+  "ep_stage_5": {
+   "Change of ownership": {
+    "loans": 174,
+    "events": 26,
+    "rate_pct": 14.94,
+    "ci_low": 10.41,
+    "ci_high": 20.99,
+    "note": ""
+   },
+   "Existing": {
+    "loans": 33852,
+    "events": 3755,
+    "rate_pct": 11.09,
+    "ci_low": 10.76,
+    "ci_high": 11.43,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 4716,
+    "events": 647,
+    "rate_pct": 13.72,
+    "ci_low": 12.77,
+    "ci_high": 14.73,
+    "note": ""
+   }
+  },
+  "ep_stage_10": {
+   "Existing": {
+    "loans": 22572,
+    "events": 9405,
+    "rate_pct": 41.67,
+    "ci_low": 41.02,
+    "ci_high": 42.31,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 3185,
+    "events": 1220,
+    "rate_pct": 38.3,
+    "ci_low": 36.63,
+    "ci_high": 40.01,
+    "note": ""
+   }
+  },
+  "ep_stage_15": {
+   "Existing": {
+    "loans": 22533,
+    "events": 14530,
+    "rate_pct": 64.48,
+    "ci_low": 63.86,
+    "ci_high": 65.11,
+    "note": ""
+   },
+   "Startup or new": {
+    "loans": 3175,
+    "events": 1862,
+    "rate_pct": 58.65,
+    "ci_low": 56.92,
+    "ci_high": 60.35,
+    "note": ""
+   }
+  },
+  "ep_cohort_1": {
+   "FY2001-2004": {
+    "loans": 1682,
+    "events": 27,
+    "rate_pct": 1.61,
+    "ci_low": 1.11,
+    "ci_high": 2.33,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24080,
+    "events": 136,
+    "rate_pct": 0.56,
+    "ci_low": 0.48,
+    "ci_high": 0.67,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 98,
+    "rate_pct": 0.51,
+    "ci_low": 0.42,
+    "ci_high": 0.63,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 146,
+    "rate_pct": 0.9,
+    "ci_low": 0.76,
+    "ci_high": 1.05,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 16203,
+    "events": 193,
+    "rate_pct": 1.19,
+    "ci_low": 1.04,
+    "ci_high": 1.37,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 18705,
+    "events": 268,
+    "rate_pct": 1.43,
+    "ci_low": 1.27,
+    "ci_high": 1.61,
+    "note": ""
+   }
+  },
+  "ep_cohort_3": {
+   "FY2001-2004": {
+    "loans": 1682,
+    "events": 111,
+    "rate_pct": 6.6,
+    "ci_low": 5.51,
+    "ci_high": 7.89,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24080,
+    "events": 858,
+    "rate_pct": 3.56,
+    "ci_low": 3.34,
+    "ci_high": 3.8,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 1102,
+    "rate_pct": 5.77,
+    "ci_low": 5.45,
+    "ci_high": 6.11,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 1506,
+    "rate_pct": 9.25,
+    "ci_low": 8.81,
+    "ci_high": 9.7,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 16134,
+    "events": 1581,
+    "rate_pct": 9.8,
+    "ci_low": 9.35,
+    "ci_high": 10.27,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 11458,
+    "events": 780,
+    "rate_pct": 6.81,
+    "ci_low": 6.36,
+    "ci_high": 7.28,
+    "note": ""
+   }
+  },
+  "ep_cohort_5": {
+   "FY2001-2004": {
+    "loans": 1682,
+    "events": 173,
+    "rate_pct": 10.29,
+    "ci_low": 8.92,
+    "ci_high": 11.83,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24080,
+    "events": 1956,
+    "rate_pct": 8.12,
+    "ci_low": 7.78,
+    "ci_high": 8.47,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19085,
+    "events": 3461,
+    "rate_pct": 18.13,
+    "ci_low": 17.59,
+    "ci_high": 18.69,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 16282,
+    "events": 3876,
+    "rate_pct": 23.81,
+    "ci_low": 23.16,
+    "ci_high": 24.47,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 15078,
+    "events": 3142,
+    "rate_pct": 20.84,
+    "ci_low": 20.2,
+    "ci_high": 21.49,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 2371,
+    "events": 341,
+    "rate_pct": 14.38,
+    "ci_low": 13.03,
+    "ci_high": 15.85,
+    "note": ""
+   }
+  },
+  "ep_cohort_10": {
+   "FY2001-2004": {
+    "loans": 1682,
+    "events": 664,
+    "rate_pct": 39.48,
+    "ci_low": 37.17,
+    "ci_high": 41.83,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24080,
+    "events": 9961,
+    "rate_pct": 41.37,
+    "ci_low": 40.75,
+    "ci_high": 41.99,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 19081,
+    "events": 10483,
+    "rate_pct": 54.94,
+    "ci_low": 54.23,
+    "ci_high": 55.64,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 12883,
+    "events": 7348,
+    "rate_pct": 57.04,
+    "ci_low": 56.18,
+    "ci_high": 57.89,
+    "note": ""
+   }
+  },
+  "ep_cohort_15": {
+   "FY2001-2004": {
+    "loans": 1682,
+    "events": 1117,
+    "rate_pct": 66.41,
+    "ci_low": 64.12,
+    "ci_high": 68.63,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 24031,
+    "events": 15276,
+    "rate_pct": 63.57,
+    "ci_low": 62.96,
+    "ci_high": 64.17,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 10432,
+    "events": 7688,
+    "rate_pct": 73.7,
+    "ci_low": 72.84,
+    "ci_high": 74.53,
+    "note": ""
+   }
+  },
+  "ep_approval_year_1": {
+   "2002": {
+    "loans": 44,
+    "events": 0,
+    "rate_pct": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 8.03,
+    "note": "few events"
+   },
+   "2003": {
+    "loans": 224,
+    "events": 7,
+    "rate_pct": 3.12,
+    "ci_low": 1.52,
+    "ci_high": 6.31,
+    "note": "few events"
+   },
+   "2004": {
+    "loans": 1403,
+    "events": 19,
+    "rate_pct": 1.35,
+    "ci_low": 0.87,
+    "ci_high": 2.11,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5124,
+    "events": 50,
+    "rate_pct": 0.98,
+    "ci_low": 0.74,
+    "ci_high": 1.28,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 49,
+    "rate_pct": 0.77,
+    "ci_low": 0.58,
+    "ci_high": 1.01,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 26,
+    "rate_pct": 0.38,
+    "ci_low": 0.26,
+    "ci_high": 0.55,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 11,
+    "rate_pct": 0.19,
+    "ci_low": 0.11,
+    "ci_high": 0.35,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 14,
+    "rate_pct": 0.33,
+    "ci_low": 0.2,
+    "ci_high": 0.55,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 27,
+    "rate_pct": 0.53,
+    "ci_low": 0.36,
+    "ci_high": 0.76,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 17,
+    "rate_pct": 0.34,
+    "ci_low": 0.21,
+    "ci_high": 0.54,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 40,
+    "rate_pct": 0.86,
+    "ci_low": 0.63,
+    "ci_high": 1.17,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 46,
+    "rate_pct": 0.93,
+    "ci_low": 0.7,
+    "ci_high": 1.24,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 36,
+    "rate_pct": 0.95,
+    "ci_low": 0.69,
+    "ci_high": 1.32,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 25,
+    "rate_pct": 0.68,
+    "ci_low": 0.46,
+    "ci_high": 1.0,
+    "note": ""
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 39,
+    "rate_pct": 1.0,
+    "ci_low": 0.74,
+    "ci_high": 1.37,
+    "note": ""
+   },
+   "2017": {
+    "loans": 3858,
+    "events": 41,
+    "rate_pct": 1.06,
+    "ci_low": 0.78,
+    "ci_high": 1.44,
+    "note": ""
+   },
+   "2018": {
+    "loans": 3812,
+    "events": 43,
+    "rate_pct": 1.13,
+    "ci_low": 0.84,
+    "ci_high": 1.52,
+    "note": ""
+   },
+   "2019": {
+    "loans": 4027,
+    "events": 55,
+    "rate_pct": 1.37,
+    "ci_low": 1.05,
+    "ci_high": 1.77,
+    "note": ""
+   },
+   "2020": {
+    "loans": 4506,
+    "events": 54,
+    "rate_pct": 1.2,
+    "ci_low": 0.92,
+    "ci_high": 1.56,
+    "note": ""
+   },
+   "2021": {
+    "loans": 5915,
+    "events": 120,
+    "rate_pct": 2.03,
+    "ci_low": 1.7,
+    "ci_high": 2.42,
+    "note": ""
+   },
+   "2022": {
+    "loans": 5263,
+    "events": 67,
+    "rate_pct": 1.27,
+    "ci_low": 1.0,
+    "ci_high": 1.61,
+    "note": ""
+   },
+   "2023": {
+    "loans": 3249,
+    "events": 37,
+    "rate_pct": 1.14,
+    "ci_low": 0.83,
+    "ci_high": 1.57,
+    "note": ""
+   },
+   "2024": {
+    "loans": 2741,
+    "events": 27,
+    "rate_pct": 0.99,
+    "ci_low": 0.68,
+    "ci_high": 1.43,
+    "note": ""
+   },
+   "2025": {
+    "loans": 1537,
+    "events": 17,
+    "rate_pct": 1.11,
+    "ci_low": 0.69,
+    "ci_high": 1.76,
+    "note": ""
+   }
+  },
+  "ep_approval_year_3": {
+   "2002": {
+    "loans": 44,
+    "events": 2,
+    "rate_pct": 4.55,
+    "ci_low": 1.26,
+    "ci_high": 15.13,
+    "note": "few events"
+   },
+   "2003": {
+    "loans": 224,
+    "events": 21,
+    "rate_pct": 9.38,
+    "ci_low": 6.21,
+    "ci_high": 13.91,
+    "note": ""
+   },
+   "2004": {
+    "loans": 1403,
+    "events": 87,
+    "rate_pct": 6.2,
+    "ci_low": 5.05,
+    "ci_high": 7.59,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5124,
+    "events": 317,
+    "rate_pct": 6.19,
+    "ci_low": 5.56,
+    "ci_high": 6.88,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 282,
+    "rate_pct": 4.41,
+    "ci_low": 3.93,
+    "ci_high": 4.94,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 140,
+    "rate_pct": 2.03,
+    "ci_low": 1.72,
+    "ci_high": 2.39,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 119,
+    "rate_pct": 2.1,
+    "ci_low": 1.76,
+    "ci_high": 2.51,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 141,
+    "rate_pct": 3.32,
+    "ci_low": 2.82,
+    "ci_high": 3.9,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 248,
+    "rate_pct": 4.83,
+    "ci_low": 4.28,
+    "ci_high": 5.45,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 316,
+    "rate_pct": 6.24,
+    "ci_low": 5.61,
+    "ci_high": 6.94,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 397,
+    "rate_pct": 8.55,
+    "ci_low": 7.78,
+    "ci_high": 9.39,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 427,
+    "rate_pct": 8.67,
+    "ci_low": 7.91,
+    "ci_high": 9.48,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 372,
+    "rate_pct": 9.85,
+    "ci_low": 8.94,
+    "ci_high": 10.85,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 330,
+    "rate_pct": 8.93,
+    "ci_low": 8.05,
+    "ci_high": 9.89,
+    "note": ""
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 377,
+    "rate_pct": 9.71,
+    "ci_low": 8.82,
+    "ci_high": 10.68,
+    "note": ""
+   },
+   "2017": {
+    "loans": 3858,
+    "events": 404,
+    "rate_pct": 10.47,
+    "ci_low": 9.54,
+    "ci_high": 11.48,
+    "note": ""
+   },
+   "2018": {
+    "loans": 3811,
+    "events": 413,
+    "rate_pct": 10.84,
+    "ci_low": 9.89,
+    "ci_high": 11.86,
+    "note": ""
+   },
+   "2019": {
+    "loans": 4011,
+    "events": 416,
+    "rate_pct": 10.37,
+    "ci_low": 9.47,
+    "ci_high": 11.35,
+    "note": ""
+   },
+   "2020": {
+    "loans": 4454,
+    "events": 348,
+    "rate_pct": 7.81,
+    "ci_low": 7.06,
+    "ci_high": 8.64,
+    "note": ""
+   },
+   "2021": {
+    "loans": 5675,
+    "events": 384,
+    "rate_pct": 6.77,
+    "ci_low": 6.14,
+    "ci_high": 7.45,
+    "note": ""
+   },
+   "2022": {
+    "loans": 4435,
+    "events": 304,
+    "rate_pct": 6.85,
+    "ci_low": 6.15,
+    "ci_high": 7.64,
+    "note": ""
+   },
+   "2023": {
+    "loans": 1348,
+    "events": 92,
+    "rate_pct": 6.82,
+    "ci_low": 5.6,
+    "ci_high": 8.3,
+    "note": ""
+   }
+  },
+  "ep_approval_year_5": {
+   "2002": {
+    "loans": 44,
+    "events": 6,
+    "rate_pct": 13.64,
+    "ci_low": 6.4,
+    "ci_high": 26.71,
+    "note": "few events"
+   },
+   "2003": {
+    "loans": 224,
+    "events": 26,
+    "rate_pct": 11.61,
+    "ci_low": 8.05,
+    "ci_high": 16.46,
+    "note": ""
+   },
+   "2004": {
+    "loans": 1403,
+    "events": 140,
+    "rate_pct": 9.98,
+    "ci_low": 8.52,
+    "ci_high": 11.66,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5124,
+    "events": 528,
+    "rate_pct": 10.3,
+    "ci_low": 9.5,
+    "ci_high": 11.17,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 533,
+    "rate_pct": 8.34,
+    "ci_low": 7.68,
+    "ci_high": 9.04,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 421,
+    "rate_pct": 6.1,
+    "ci_low": 5.56,
+    "ci_high": 6.69,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 474,
+    "rate_pct": 8.38,
+    "ci_low": 7.68,
+    "ci_high": 9.13,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 510,
+    "rate_pct": 12.0,
+    "ci_low": 11.06,
+    "ci_high": 13.01,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 865,
+    "rate_pct": 16.86,
+    "ci_low": 15.86,
+    "ci_high": 17.91,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 1035,
+    "rate_pct": 20.45,
+    "ci_low": 19.36,
+    "ci_high": 21.58,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4643,
+    "events": 1051,
+    "rate_pct": 22.64,
+    "ci_low": 21.46,
+    "ci_high": 23.86,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4927,
+    "events": 1135,
+    "rate_pct": 23.04,
+    "ci_low": 21.88,
+    "ci_high": 24.23,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3775,
+    "events": 875,
+    "rate_pct": 23.18,
+    "ci_low": 21.86,
+    "ci_high": 24.55,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3697,
+    "events": 842,
+    "rate_pct": 22.78,
+    "ci_low": 21.45,
+    "ci_high": 24.15,
+    "note": ""
+   },
+   "2016": {
+    "loans": 3883,
+    "events": 1024,
+    "rate_pct": 26.37,
+    "ci_low": 25.01,
+    "ci_high": 27.78,
+    "note": ""
+   },
+   "2017": {
+    "loans": 3846,
+    "events": 1032,
+    "rate_pct": 26.83,
+    "ci_low": 25.46,
+    "ci_high": 28.26,
+    "note": ""
+   },
+   "2018": {
+    "loans": 3740,
+    "events": 876,
+    "rate_pct": 23.42,
+    "ci_low": 22.09,
+    "ci_high": 24.81,
+    "note": ""
+   },
+   "2019": {
+    "loans": 3778,
+    "events": 683,
+    "rate_pct": 18.08,
+    "ci_low": 16.88,
+    "ci_high": 19.34,
+    "note": ""
+   },
+   "2020": {
+    "loans": 3714,
+    "events": 551,
+    "rate_pct": 14.84,
+    "ci_low": 13.73,
+    "ci_high": 16.02,
+    "note": ""
+   },
+   "2021": {
+    "loans": 2371,
+    "events": 341,
+    "rate_pct": 14.38,
+    "ci_low": 13.03,
+    "ci_high": 15.85,
+    "note": ""
+   }
+  },
+  "ep_approval_year_10": {
+   "2002": {
+    "loans": 44,
+    "events": 17,
+    "rate_pct": 38.64,
+    "ci_low": 25.72,
+    "ci_high": 53.38,
+    "note": ""
+   },
+   "2003": {
+    "loans": 224,
+    "events": 90,
+    "rate_pct": 40.18,
+    "ci_low": 33.98,
+    "ci_high": 46.71,
+    "note": ""
+   },
+   "2004": {
+    "loans": 1403,
+    "events": 552,
+    "rate_pct": 39.34,
+    "ci_low": 36.82,
+    "ci_high": 41.93,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5124,
+    "events": 2091,
+    "rate_pct": 40.81,
+    "ci_low": 39.47,
+    "ci_high": 42.16,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 2645,
+    "rate_pct": 41.37,
+    "ci_low": 40.17,
+    "ci_high": 42.58,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6904,
+    "events": 2713,
+    "rate_pct": 39.3,
+    "ci_low": 38.15,
+    "ci_high": 40.45,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5658,
+    "events": 2512,
+    "rate_pct": 44.4,
+    "ci_low": 43.11,
+    "ci_high": 45.7,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4250,
+    "events": 2072,
+    "rate_pct": 48.75,
+    "ci_low": 47.25,
+    "ci_high": 50.26,
+    "note": ""
+   },
+   "2010": {
+    "loans": 5131,
+    "events": 2750,
+    "rate_pct": 53.6,
+    "ci_low": 52.23,
+    "ci_high": 54.96,
+    "note": ""
+   },
+   "2011": {
+    "loans": 5061,
+    "events": 2916,
+    "rate_pct": 57.62,
+    "ci_low": 56.25,
+    "ci_high": 58.97,
+    "note": ""
+   },
+   "2012": {
+    "loans": 4639,
+    "events": 2745,
+    "rate_pct": 59.17,
+    "ci_low": 57.75,
+    "ci_high": 60.58,
+    "note": ""
+   },
+   "2013": {
+    "loans": 4886,
+    "events": 2913,
+    "rate_pct": 59.62,
+    "ci_low": 58.24,
+    "ci_high": 60.99,
+    "note": ""
+   },
+   "2014": {
+    "loans": 3605,
+    "events": 2064,
+    "rate_pct": 57.25,
+    "ci_low": 55.63,
+    "ci_high": 58.86,
+    "note": ""
+   },
+   "2015": {
+    "loans": 3000,
+    "events": 1640,
+    "rate_pct": 54.67,
+    "ci_low": 52.88,
+    "ci_high": 56.44,
+    "note": ""
+   },
+   "2016": {
+    "loans": 1392,
+    "events": 731,
+    "rate_pct": 52.51,
+    "ci_low": 49.89,
+    "ci_high": 55.13,
+    "note": ""
+   }
+  },
+  "ep_approval_year_15": {
+   "2002": {
+    "loans": 44,
+    "events": 32,
+    "rate_pct": 72.73,
+    "ci_low": 58.15,
+    "ci_high": 83.65,
+    "note": ""
+   },
+   "2003": {
+    "loans": 224,
+    "events": 144,
+    "rate_pct": 64.29,
+    "ci_low": 57.82,
+    "ci_high": 70.27,
+    "note": ""
+   },
+   "2004": {
+    "loans": 1403,
+    "events": 932,
+    "rate_pct": 66.43,
+    "ci_low": 63.92,
+    "ci_high": 68.85,
+    "note": ""
+   },
+   "2005": {
+    "loans": 5124,
+    "events": 3364,
+    "rate_pct": 65.65,
+    "ci_low": 64.34,
+    "ci_high": 66.94,
+    "note": ""
+   },
+   "2006": {
+    "loans": 6394,
+    "events": 4025,
+    "rate_pct": 62.95,
+    "ci_low": 61.76,
+    "ci_high": 64.13,
+    "note": ""
+   },
+   "2007": {
+    "loans": 6903,
+    "events": 4203,
+    "rate_pct": 60.89,
+    "ci_low": 59.73,
+    "ci_high": 62.03,
+    "note": ""
+   },
+   "2008": {
+    "loans": 5610,
+    "events": 3684,
+    "rate_pct": 65.67,
+    "ci_low": 64.42,
+    "ci_high": 66.9,
+    "note": ""
+   },
+   "2009": {
+    "loans": 4083,
+    "events": 2898,
+    "rate_pct": 70.98,
+    "ci_low": 69.57,
+    "ci_high": 72.35,
+    "note": ""
+   },
+   "2010": {
+    "loans": 4432,
+    "events": 3294,
+    "rate_pct": 74.32,
+    "ci_low": 73.02,
+    "ci_high": 75.59,
+    "note": ""
+   },
+   "2011": {
+    "loans": 1917,
+    "events": 1496,
+    "rate_pct": 78.04,
+    "ci_low": 76.13,
+    "ci_high": 79.83,
+    "note": ""
+   }
+  }
+ },
+ "c7a": {
+  "1": {
+   "loans": 365449.0,
+   "events": 147.0,
+   "rate_pct": 0.04,
+   "ci_low": 0.03,
+   "ci_high": 0.05
+  },
+  "3": {
+   "loans": 307612.0,
+   "events": 4307.0,
+   "rate_pct": 1.4,
+   "ci_low": 1.36,
+   "ci_high": 1.44
+  },
+  "5": {
+   "loans": 269635.0,
+   "events": 10498.0,
+   "rate_pct": 3.89,
+   "ci_low": 3.82,
+   "ci_high": 3.97
+  },
+  "10": {
+   "loans": 181300.0,
+   "events": 18527.0,
+   "rate_pct": 10.22,
+   "ci_low": 10.08,
+   "ci_high": 10.36
+  },
+  "15": {
+   "loans": 125216.0,
+   "events": 19058.0,
+   "rate_pct": 15.22,
+   "ci_low": 15.02,
+   "ci_high": 15.42
+  }
+ },
+ "c7a_cohort": {
+  "1": {
+   "FY2001-2004": {
+    "loans": 49278,
+    "events": 13,
+    "rate_pct": 0.03,
+    "ci_low": 0.02,
+    "ci_high": 0.05,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 45437,
+    "events": 19,
+    "rate_pct": 0.04,
+    "ci_low": 0.03,
+    "ci_high": 0.07,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 42448,
+    "events": 21,
+    "rate_pct": 0.05,
+    "ci_low": 0.03,
+    "ci_high": 0.08,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 45896,
+    "events": 6,
+    "rate_pct": 0.01,
+    "ci_low": 0.01,
+    "ci_high": 0.03,
+    "note": "few events"
+   },
+   "FY2017-2020": {
+    "loans": 69493,
+    "events": 45,
+    "rate_pct": 0.06,
+    "ci_low": 0.05,
+    "ci_high": 0.09,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 112897,
+    "events": 43,
+    "rate_pct": 0.04,
+    "ci_low": 0.03,
+    "ci_high": 0.05,
+    "note": ""
+   }
+  },
+  "3": {
+   "FY2001-2004": {
+    "loans": 49278,
+    "events": 557,
+    "rate_pct": 1.13,
+    "ci_low": 1.04,
+    "ci_high": 1.23,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 45437,
+    "events": 1440,
+    "rate_pct": 3.17,
+    "ci_low": 3.01,
+    "ci_high": 3.33,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 42448,
+    "events": 322,
+    "rate_pct": 0.76,
+    "ci_low": 0.68,
+    "ci_high": 0.85,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 45896,
+    "events": 346,
+    "rate_pct": 0.75,
+    "ci_low": 0.68,
+    "ci_high": 0.84,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 69491,
+    "events": 935,
+    "rate_pct": 1.35,
+    "ci_low": 1.26,
+    "ci_high": 1.43,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 55062,
+    "events": 707,
+    "rate_pct": 1.28,
+    "ci_low": 1.19,
+    "ci_high": 1.38,
+    "note": ""
+   }
+  },
+  "5": {
+   "FY2001-2004": {
+    "loans": 49278,
+    "events": 1914,
+    "rate_pct": 3.88,
+    "ci_low": 3.72,
+    "ci_high": 4.06,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 45436,
+    "events": 3750,
+    "rate_pct": 8.25,
+    "ci_low": 8.0,
+    "ci_high": 8.51,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 42448,
+    "events": 1056,
+    "rate_pct": 2.49,
+    "ci_low": 2.34,
+    "ci_high": 2.64,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 45895,
+    "events": 941,
+    "rate_pct": 2.05,
+    "ci_low": 1.92,
+    "ci_high": 2.18,
+    "note": ""
+   },
+   "FY2017-2020": {
+    "loans": 69479,
+    "events": 2533,
+    "rate_pct": 3.65,
+    "ci_low": 3.51,
+    "ci_high": 3.79,
+    "note": ""
+   },
+   "FY2021-2026": {
+    "loans": 17099,
+    "events": 304,
+    "rate_pct": 1.78,
+    "ci_low": 1.59,
+    "ci_high": 1.99,
+    "note": ""
+   }
+  },
+  "10": {
+   "FY2001-2004": {
+    "loans": 49277,
+    "events": 4285,
+    "rate_pct": 8.7,
+    "ci_low": 8.45,
+    "ci_high": 8.95,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 45433,
+    "events": 9374,
+    "rate_pct": 20.63,
+    "ci_low": 20.26,
+    "ci_high": 21.01,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 42442,
+    "events": 2796,
+    "rate_pct": 6.59,
+    "ci_low": 6.36,
+    "ci_high": 6.83,
+    "note": ""
+   },
+   "FY2013-2016": {
+    "loans": 44146,
+    "events": 2072,
+    "rate_pct": 4.69,
+    "ci_low": 4.5,
+    "ci_high": 4.89,
+    "note": ""
+   }
+  },
+  "15": {
+   "FY2001-2004": {
+    "loans": 49271,
+    "events": 5761,
+    "rate_pct": 11.69,
+    "ci_low": 11.41,
+    "ci_high": 11.98,
+    "note": ""
+   },
+   "FY2005-2008": {
+    "loans": 45406,
+    "events": 10849,
+    "rate_pct": 23.89,
+    "ci_low": 23.5,
+    "ci_high": 24.29,
+    "note": ""
+   },
+   "FY2009-2012": {
+    "loans": 30538,
+    "events": 2448,
+    "rate_pct": 8.02,
+    "ci_low": 7.72,
+    "ci_high": 8.33,
+    "note": ""
+   }
+  }
+ },
+ "standardized": [
+  {
+   "cohort": "All",
+   "horizon": 5,
+   "p504": 3.401592597725165,
+   "p7a": 3.9103814494561515,
+   "share_504_matched": 99.98401261937244
+  },
+  {
+   "cohort": "All",
+   "horizon": 10,
+   "p504": 8.725568135091422,
+   "p7a": 11.171342294447964,
+   "share_504_matched": 99.98081455900893
+  },
+  {
+   "cohort": "All",
+   "horizon": 15,
+   "p504": 12.797010917158037,
+   "p7a": 16.621391551357785,
+   "share_504_matched": 99.99221653596933
+  },
+  {
+   "cohort": "FY2001-2004",
+   "horizon": 10,
+   "p504": 7.414037903574294,
+   "p7a": 7.858377489843055,
+   "share_504_matched": 99.99382716049384
+  },
+  {
+   "cohort": "FY2005-2008",
+   "horizon": 10,
+   "p504": 18.314855875831487,
+   "p7a": 20.281931244291833,
+   "share_504_matched": 99.9879071267333
+  },
+  {
+   "cohort": "FY2009-2012",
+   "horizon": 10,
+   "p504": 2.595019659239843,
+   "p7a": 6.489119276476285,
+   "share_504_matched": 99.96855510717467
+  },
+  {
+   "cohort": "FY2013-2016",
+   "horizon": 5,
+   "p504": 0.7310480402997911,
+   "p7a": 2.159918345051372,
+   "share_504_matched": 99.97543299348975
+  },
+  {
+   "cohort": "FY2017-2020",
+   "horizon": 5,
+   "p504": 0.19896538002387582,
+   "p7a": 2.751737574444147,
+   "share_504_matched": 100.0
+  }
+ ],
+ "cancelled": {
+  "approved": 122735,
+  "cancelled": 18796,
+  "rate_pct": 15.31
+ },
+ "severity": {
+  "n": 7049,
+  "median": 0.87,
+  "dollar": 0.81,
+  "over_100": 509,
+  "dollars": 3618795293.83
+ },
+ "median_years_0508": {
+  "charged off": 4.947296372347707,
+  "paid in full": 9.544147843942506
+ },
+ "median_years_to_chargeoff": 5.25,
+ "sensitivity": [
+  {
+   "variant": "Headline",
+   "horizon_years": 5,
+   "rate_pct": 3.4,
+   "loans": 93824
+  },
+  {
+   "variant": "Clock starts at approval, not first disbursement",
+   "horizon_years": 5,
+   "rate_pct": 2.29,
+   "loans": 98504
+  },
+  {
+   "variant": "Refinancing loans added back",
+   "horizon_years": 5,
+   "rate_pct": 3.33,
+   "loans": 96480
+  },
+  {
+   "variant": "FY1991-2000 loans with an industry code (partial coverage)",
+   "horizon_years": 5,
+   "rate_pct": 1.22,
+   "loans": 12584
+  },
+  {
+   "variant": "Weighted by loan dollars",
+   "horizon_years": 5,
+   "rate_pct": 3.89,
+   "loans": 93824
+  },
+  {
+   "variant": "Headline",
+   "horizon_years": 10,
+   "rate_pct": 8.72,
+   "loans": 72972
+  },
+  {
+   "variant": "Clock starts at approval, not first disbursement",
+   "horizon_years": 10,
+   "rate_pct": 8.01,
+   "loans": 76360
+  },
+  {
+   "variant": "Refinancing loans added back",
+   "horizon_years": 10,
+   "rate_pct": 8.56,
+   "loans": 74730
+  },
+  {
+   "variant": "FY1991-2000 loans with an industry code (partial coverage)",
+   "horizon_years": 10,
+   "rate_pct": 2.65,
+   "loans": 12584
+  },
+  {
+   "variant": "Weighted by loan dollars",
+   "horizon_years": 10,
+   "rate_pct": 10.06,
+   "loans": 72972
+  },
+  {
+   "variant": "Headline",
+   "horizon_years": 15,
+   "rate_pct": 12.8,
+   "loans": 51391
+  },
+  {
+   "variant": "Clock starts at approval, not first disbursement",
+   "horizon_years": 15,
+   "rate_pct": 11.96,
+   "loans": 55450
+  },
+  {
+   "variant": "Refinancing loans added back",
+   "horizon_years": 15,
+   "rate_pct": 12.78,
+   "loans": 51441
+  },
+  {
+   "variant": "FY1991-2000 loans with an industry code (partial coverage)",
+   "horizon_years": 15,
+   "rate_pct": 3.7,
+   "loans": 12584
+  },
+  {
+   "variant": "Weighted by loan dollars",
+   "horizon_years": 15,
+   "rate_pct": 14.9,
+   "loans": 51391
+  }
+ ],
+ "stage_label_share_504": 86.2,
+ "placeholder_504": 5924,
+ "placeholder_7a": 48119,
+ "refi": 5352,
+ "blank_1991_2000": 58.7,
+ "blank_2001_2026": 0.44
+}
