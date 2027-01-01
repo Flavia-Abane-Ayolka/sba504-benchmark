@@ -1,0 +1,32 @@
+check,group,loans,events,rate_pct,ci_low,ci_high
+Size: fifths of the loan amount,1 smallest,14606,980,6.71,6.32,7.13
+Size: fifths of the loan amount,2,14587,1076,7.38,6.96,7.81
+Size: fifths of the loan amount,3,14593,1209,8.28,7.85,8.74
+Size: fifths of the loan amount,4,14594,1352,9.26,8.8,9.75
+Size: fifths of the loan amount,5 largest,14592,1749,11.99,11.47,12.52
+"Size: dollars at approval, no inflation adjustment",Under $250k,21694,1549,7.14,6.81,7.49
+"Size: dollars at approval, no inflation adjustment",$250k to $500k,22469,1809,8.05,7.7,8.41
+"Size: dollars at approval, no inflation adjustment",$500k to $1M,17942,1733,9.66,9.24,10.1
+"Size: dollars at approval, no inflation adjustment",$1M to $2M,9068,1141,12.58,11.92,13.28
+"Size: dollars at approval, no inflation adjustment",$2M and over,1799,134,7.45,6.32,8.75
+"Size: fifths of 504 loan plus lender loan, FY2003 on",1 smallest,13144,890,6.77,6.35,7.21
+"Size: fifths of 504 loan plus lender loan, FY2003 on",2,13144,989,7.52,7.09,7.99
+"Size: fifths of 504 loan plus lender loan, FY2003 on",3,13142,1110,8.45,7.98,8.93
+"Size: fifths of 504 loan plus lender loan, FY2003 on",4,13143,1259,9.58,9.09,10.09
+"Size: fifths of 504 loan plus lender loan, FY2003 on",5 largest,13143,1677,12.76,12.2,13.34
+Periods: alternative cohorts,FY2001-2003,11040,662,6.0,5.57,6.45
+Periods: alternative cohorts,FY2004-2007,24310,4201,17.28,16.81,17.76
+Periods: alternative cohorts,FY2008-2010,15039,1235,8.21,7.78,8.66
+Periods: alternative cohorts,FY2011-2016,22583,268,1.19,1.05,1.34
+Industry: five broad groups,Business and other services,23922,1921,8.03,7.69,8.38
+Industry: five broad groups,Goods,18097,1722,9.52,9.1,9.95
+Industry: five broad groups,Health and education,14962,806,5.39,5.04,5.76
+Industry: five broad groups,Leisure and lodging,8102,1415,17.46,16.65,18.31
+Industry: five broad groups,Trade and transport,7889,502,6.36,5.85,6.92
+Leaving out lodging,All other sectors,67154,5260,7.83,7.63,8.04
+Leaving out FY2005 to 2008,All other years,48164,1823,3.78,3.62,3.96
+"Stage: unreported kept as its own group, FY2001 to 2008",Existing,35653,4716,13.23,12.88,13.58
+"Stage: unreported kept as its own group, FY2001 to 2008",Startup or new,5347,1028,19.23,18.19,20.3
+Exact duplicate rows kept,All,72974,6366,8.72,8.52,8.93
+Missing industry codes: if none of them had been charged off,All,73611,6366,8.65,,
+Missing industry codes: if every one had been charged off,All,73611,7005,9.52,,

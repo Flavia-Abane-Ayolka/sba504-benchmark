@@ -1,0 +1,5 @@
+program,recorded_term,loans,events,rate_pct,ci_low,ci_high
+7(a),240 months or more,71421,2373,3.32,3.19,3.46
+7(a),Under 240 months,582160,110509,18.98,18.88,19.08
+504,240 months or more,70024,7062,10.09,9.86,10.31
+504,Under 240 months,3671,365,9.94,9.02,10.95

@@ -1,0 +1,21 @@
+biz,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+Corporation,1,86055,802,0.93,0.87,1.0,
+Corporation,3,79148,5463,6.9,6.73,7.08,
+Corporation,5,69702,11847,17.0,16.72,17.28,
+Corporation,10,50677,26237,51.77,51.34,52.21,
+Corporation,15,31539,21644,68.63,68.11,69.14,
+Individual,1,7872,33,0.42,0.3,0.59,
+Individual,3,7587,325,4.28,3.85,4.76,
+Individual,5,7112,787,11.07,10.36,11.82,
+Individual,10,5818,2258,38.81,37.57,40.07,
+Individual,15,3755,2263,60.27,58.69,61.82,
+Not reported,1,79,0,0.0,0.0,4.64,few events
+Not reported,3,79,2,2.53,0.7,8.77,few events
+Not reported,5,78,4,5.13,2.01,12.46,few events
+Not reported,10,76,45,59.21,47.98,69.56,
+Not reported,15,60,55,91.67,81.93,96.39,
+Partnership,1,2031,33,1.62,1.16,2.27,
+Partnership,3,1907,148,7.76,6.64,9.05,
+Partnership,5,1686,311,18.45,16.67,20.37,
+Partnership,10,1155,640,55.41,52.53,58.26,
+Partnership,15,791,560,70.8,67.53,73.86,

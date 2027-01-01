@@ -1,0 +1,22 @@
+program,cohort,outcome,loans,p25_years,median_years,p75_years
+504,FY2001-2004,charged off,1465,5.51,7.36,9.32
+504,FY2005-2008,charged off,4780,3.57,4.95,6.49
+504,FY2005-2008,paid in full,17513,6.97,9.54,12.12
+504,FY2009-2012,charged off,545,3.2,4.54,6.23
+504,FY2009-2012,paid in full,14225,5.14,7.7,9.97
+504,FY2013-2016,charged off,174,2.8,4.18,5.99
+504,FY2013-2016,paid in full,9841,3.96,5.8,7.95
+504,FY2017-2020,charged off,58,2.73,4.32,6.13
+504,FY2017-2020,paid in full,4685,2.54,3.87,5.38
+504,FY2021-2026,paid in full,1634,1.4,2.39,3.39
+7(a) standard term loans,FY2001-2004,charged off,5972,4.51,6.44,10.73
+7(a) standard term loans,FY2005-2008,charged off,11030,4.04,7.02,9.05
+7(a) standard term loans,FY2005-2008,paid in full,28089,4.41,7.0,9.92
+7(a) standard term loans,FY2009-2012,charged off,3158,4.45,5.93,7.66
+7(a) standard term loans,FY2009-2012,paid in full,37413,3.75,5.81,8.25
+7(a) standard term loans,FY2013-2016,charged off,2339,3.75,5.73,7.81
+7(a) standard term loans,FY2013-2016,paid in full,37740,3.39,5.21,7.49
+7(a) standard term loans,FY2017-2020,charged off,4257,3.19,4.49,5.97
+7(a) standard term loans,FY2017-2020,paid in full,40636,2.83,4.1,5.58
+7(a) standard term loans,FY2021-2026,charged off,1594,1.87,2.64,3.56
+7(a) standard term loans,FY2021-2026,paid in full,20577,1.48,2.39,3.41

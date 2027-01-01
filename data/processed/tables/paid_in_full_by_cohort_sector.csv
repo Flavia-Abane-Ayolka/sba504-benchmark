@@ -1,0 +1,456 @@
+cohort,sector_name,horizon_years,loans,events,rate_pct,ci_low,ci_high,note
+FY2001-2004,Accommodation (excl. food services),1,145.0,8.0,5.52,2.82,10.51,few events
+FY2001-2004,Accommodation (excl. food services),3,145.0,15.0,10.34,6.37,16.37,
+FY2001-2004,Accommodation (excl. food services),5,145.0,19.0,13.1,8.55,19.56,
+FY2001-2004,Accommodation (excl. food services),10,145.0,54.0,37.24,29.8,45.34,
+FY2001-2004,Accommodation (excl. food services),15,145.0,89.0,61.38,53.26,68.91,
+FY2001-2004,Administrative and waste services,1,50.0,2.0,4.0,1.1,13.46,few events
+FY2001-2004,Administrative and waste services,3,50.0,6.0,12.0,5.62,23.8,few events
+FY2001-2004,Administrative and waste services,5,50.0,8.0,16.0,8.34,28.51,few events
+FY2001-2004,Administrative and waste services,10,50.0,21.0,42.0,29.38,55.77,
+FY2001-2004,Administrative and waste services,15,50.0,35.0,70.0,56.25,80.9,
+FY2001-2004,Agriculture and forestry,1,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Agriculture and forestry,3,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Agriculture and forestry,5,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Agriculture and forestry,10,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Agriculture and forestry,15,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,"Arts, entertainment and recreation",1,87.0,2.0,2.3,0.63,8.0,few events
+FY2001-2004,"Arts, entertainment and recreation",3,87.0,5.0,5.75,2.48,12.76,few events
+FY2001-2004,"Arts, entertainment and recreation",5,87.0,9.0,10.34,5.54,18.5,few events
+FY2001-2004,"Arts, entertainment and recreation",10,87.0,29.0,33.33,24.32,43.76,
+FY2001-2004,"Arts, entertainment and recreation",15,87.0,49.0,56.32,45.85,66.26,
+FY2001-2004,Construction,1,94.0,3.0,3.19,1.09,8.97,few events
+FY2001-2004,Construction,3,94.0,9.0,9.57,5.12,17.2,few events
+FY2001-2004,Construction,5,94.0,17.0,18.09,11.61,27.07,
+FY2001-2004,Construction,10,94.0,47.0,50.0,40.09,59.91,
+FY2001-2004,Construction,15,94.0,73.0,77.66,68.25,84.9,
+FY2001-2004,Education,1,37.0,1.0,2.7,0.48,13.82,few events
+FY2001-2004,Education,3,37.0,1.0,2.7,0.48,13.82,few events
+FY2001-2004,Education,5,37.0,3.0,8.11,2.8,21.3,few events
+FY2001-2004,Education,10,37.0,15.0,40.54,26.35,56.51,
+FY2001-2004,Education,15,37.0,21.0,56.76,40.91,71.33,
+FY2001-2004,Finance and insurance,1,33.0,0.0,0.0,0.0,10.43,few events
+FY2001-2004,Finance and insurance,3,33.0,2.0,6.06,1.68,19.61,few events
+FY2001-2004,Finance and insurance,5,33.0,2.0,6.06,1.68,19.61,few events
+FY2001-2004,Finance and insurance,10,33.0,15.0,45.45,29.84,62.01,
+FY2001-2004,Finance and insurance,15,33.0,21.0,63.64,46.62,77.81,
+FY2001-2004,Health care and social assistance,1,345.0,1.0,0.29,0.05,1.62,few events
+FY2001-2004,Health care and social assistance,3,345.0,17.0,4.93,3.1,7.75,
+FY2001-2004,Health care and social assistance,5,345.0,23.0,6.67,4.48,9.8,
+FY2001-2004,Health care and social assistance,10,345.0,140.0,40.58,35.53,45.84,
+FY2001-2004,Health care and social assistance,15,345.0,242.0,70.14,65.12,74.73,
+FY2001-2004,Information,1,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Information,3,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Information,5,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Information,10,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Information,15,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Manufacturing (excl. food),1,223.0,2.0,0.9,0.25,3.21,few events
+FY2001-2004,Manufacturing (excl. food),3,223.0,14.0,6.28,3.78,10.26,
+FY2001-2004,Manufacturing (excl. food),5,223.0,27.0,12.11,8.46,17.04,
+FY2001-2004,Manufacturing (excl. food),10,223.0,99.0,44.39,38.02,50.96,
+FY2001-2004,Manufacturing (excl. food),15,223.0,158.0,70.85,64.57,76.42,
+FY2001-2004,"Mining, oil and gas",1,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,"Mining, oil and gas",3,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,"Mining, oil and gas",5,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,"Mining, oil and gas",10,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,"Mining, oil and gas",15,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Other services,1,250.0,2.0,0.8,0.22,2.87,few events
+FY2001-2004,Other services,3,250.0,12.0,4.8,2.77,8.2,
+FY2001-2004,Other services,5,250.0,17.0,6.8,4.29,10.62,
+FY2001-2004,Other services,10,250.0,73.0,29.2,23.91,35.12,
+FY2001-2004,Other services,15,250.0,145.0,58.0,51.81,63.95,
+FY2001-2004,Professional services,1,198.0,3.0,1.52,0.52,4.36,few events
+FY2001-2004,Professional services,3,198.0,13.0,6.57,3.88,10.91,
+FY2001-2004,Professional services,5,198.0,21.0,10.61,7.04,15.67,
+FY2001-2004,Professional services,10,198.0,87.0,43.94,37.21,50.9,
+FY2001-2004,Professional services,15,198.0,148.0,74.75,68.26,80.29,
+FY2001-2004,Real estate and rental,1,31.0,2.0,6.45,1.79,20.72,few events
+FY2001-2004,Real estate and rental,3,31.0,3.0,9.68,3.35,24.9,few events
+FY2001-2004,Real estate and rental,5,31.0,4.0,12.9,5.13,28.85,few events
+FY2001-2004,Real estate and rental,10,31.0,11.0,35.48,21.12,53.05,
+FY2001-2004,Real estate and rental,15,31.0,19.0,61.29,43.82,76.27,
+FY2001-2004,Transportation and warehousing,1,47.0,0.0,0.0,0.0,7.56,few events
+FY2001-2004,Transportation and warehousing,3,47.0,3.0,6.38,2.19,17.16,few events
+FY2001-2004,Transportation and warehousing,5,47.0,4.0,8.51,3.36,19.93,few events
+FY2001-2004,Transportation and warehousing,10,47.0,17.0,36.17,23.97,50.46,
+FY2001-2004,Transportation and warehousing,15,47.0,32.0,68.09,53.83,79.6,
+FY2001-2004,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Utilities,10,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Utilities,15,,,,,,suppressed (fewer than 30 loans)
+FY2001-2004,Wholesale (excl. grocery),1,98.0,0.0,0.0,0.0,3.77,few events
+FY2001-2004,Wholesale (excl. grocery),3,98.0,7.0,7.14,3.5,14.02,few events
+FY2001-2004,Wholesale (excl. grocery),5,98.0,13.0,13.27,7.92,21.38,
+FY2001-2004,Wholesale (excl. grocery),10,98.0,46.0,46.94,37.36,56.75,
+FY2001-2004,Wholesale (excl. grocery),15,98.0,70.0,71.43,61.81,79.43,
+FY2005-2008,Accommodation (excl. food services),1,2404.0,23.0,0.96,0.64,1.43,
+FY2005-2008,Accommodation (excl. food services),3,2404.0,133.0,5.53,4.69,6.52,
+FY2005-2008,Accommodation (excl. food services),5,2404.0,218.0,9.07,7.98,10.28,
+FY2005-2008,Accommodation (excl. food services),10,2404.0,870.0,36.19,34.29,38.13,
+FY2005-2008,Accommodation (excl. food services),15,2397.0,1289.0,53.78,51.78,55.76,
+FY2005-2008,Administrative and waste services,1,762.0,3.0,0.39,0.13,1.15,few events
+FY2005-2008,Administrative and waste services,3,762.0,34.0,4.46,3.21,6.17,
+FY2005-2008,Administrative and waste services,5,762.0,69.0,9.06,7.22,11.3,
+FY2005-2008,Administrative and waste services,10,762.0,330.0,43.31,39.83,46.85,
+FY2005-2008,Administrative and waste services,15,761.0,510.0,67.02,63.6,70.26,
+FY2005-2008,Agriculture and forestry,1,178.0,1.0,0.56,0.1,3.11,few events
+FY2005-2008,Agriculture and forestry,3,178.0,6.0,3.37,1.55,7.16,few events
+FY2005-2008,Agriculture and forestry,5,178.0,20.0,11.24,7.39,16.72,
+FY2005-2008,Agriculture and forestry,10,178.0,87.0,48.88,41.63,56.17,
+FY2005-2008,Agriculture and forestry,15,178.0,122.0,68.54,61.39,74.91,
+FY2005-2008,"Arts, entertainment and recreation",1,741.0,3.0,0.4,0.14,1.18,few events
+FY2005-2008,"Arts, entertainment and recreation",3,741.0,16.0,2.16,1.33,3.48,
+FY2005-2008,"Arts, entertainment and recreation",5,741.0,50.0,6.75,5.16,8.79,
+FY2005-2008,"Arts, entertainment and recreation",10,741.0,269.0,36.3,32.92,39.83,
+FY2005-2008,"Arts, entertainment and recreation",15,739.0,422.0,57.1,53.51,60.63,
+FY2005-2008,Construction,1,2059.0,11.0,0.53,0.3,0.95,
+FY2005-2008,Construction,3,2059.0,67.0,3.25,2.57,4.11,
+FY2005-2008,Construction,5,2059.0,156.0,7.58,6.51,8.8,
+FY2005-2008,Construction,10,2059.0,797.0,38.71,36.63,40.83,
+FY2005-2008,Construction,15,2057.0,1230.0,59.8,57.66,61.89,
+FY2005-2008,Education,1,366.0,3.0,0.82,0.28,2.38,few events
+FY2005-2008,Education,3,366.0,18.0,4.92,3.13,7.64,
+FY2005-2008,Education,5,366.0,29.0,7.92,5.57,11.15,
+FY2005-2008,Education,10,366.0,138.0,37.7,32.89,42.77,
+FY2005-2008,Education,15,365.0,244.0,66.85,61.87,71.48,
+FY2005-2008,Finance and insurance,1,631.0,7.0,1.11,0.54,2.27,few events
+FY2005-2008,Finance and insurance,3,631.0,34.0,5.39,3.88,7.44,
+FY2005-2008,Finance and insurance,5,631.0,50.0,7.92,6.06,10.3,
+FY2005-2008,Finance and insurance,10,631.0,248.0,39.3,35.57,43.17,
+FY2005-2008,Finance and insurance,15,631.0,376.0,59.59,55.71,63.35,
+FY2005-2008,Health care and social assistance,1,4501.0,15.0,0.33,0.2,0.55,
+FY2005-2008,Health care and social assistance,3,4501.0,96.0,2.13,1.75,2.6,
+FY2005-2008,Health care and social assistance,5,4501.0,332.0,7.38,6.65,8.18,
+FY2005-2008,Health care and social assistance,10,4501.0,1876.0,41.68,40.25,43.13,
+FY2005-2008,Health care and social assistance,15,4486.0,3015.0,67.21,65.82,68.57,
+FY2005-2008,Information,1,273.0,2.0,0.73,0.2,2.63,few events
+FY2005-2008,Information,3,273.0,17.0,6.23,3.92,9.75,
+FY2005-2008,Information,5,273.0,32.0,11.72,8.43,16.08,
+FY2005-2008,Information,10,273.0,129.0,47.25,41.41,53.17,
+FY2005-2008,Information,15,273.0,180.0,65.93,60.13,71.3,
+FY2005-2008,Management of companies,1,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Management of companies,3,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Management of companies,5,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Management of companies,10,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Management of companies,15,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Manufacturing (excl. food),1,3653.0,28.0,0.77,0.53,1.11,
+FY2005-2008,Manufacturing (excl. food),3,3653.0,163.0,4.46,3.84,5.18,
+FY2005-2008,Manufacturing (excl. food),5,3653.0,368.0,10.07,9.14,11.09,
+FY2005-2008,Manufacturing (excl. food),10,3653.0,1755.0,48.04,46.43,49.66,
+FY2005-2008,Manufacturing (excl. food),15,3646.0,2518.0,69.06,67.54,70.54,
+FY2005-2008,"Mining, oil and gas",1,34.0,0.0,0.0,0.0,10.15,few events
+FY2005-2008,"Mining, oil and gas",3,34.0,2.0,5.88,1.63,19.09,few events
+FY2005-2008,"Mining, oil and gas",5,34.0,4.0,11.76,4.67,26.62,few events
+FY2005-2008,"Mining, oil and gas",10,34.0,19.0,55.88,39.45,71.12,
+FY2005-2008,"Mining, oil and gas",15,34.0,25.0,73.53,56.88,85.4,
+FY2005-2008,Other services,1,2664.0,12.0,0.45,0.26,0.79,
+FY2005-2008,Other services,3,2664.0,70.0,2.63,2.09,3.31,
+FY2005-2008,Other services,5,2664.0,157.0,5.89,5.06,6.85,
+FY2005-2008,Other services,10,2664.0,952.0,35.74,33.94,37.57,
+FY2005-2008,Other services,15,2656.0,1579.0,59.45,57.57,61.3,
+FY2005-2008,Professional services,1,2976.0,10.0,0.34,0.18,0.62,
+FY2005-2008,Professional services,3,2976.0,69.0,2.32,1.84,2.92,
+FY2005-2008,Professional services,5,2976.0,203.0,6.82,5.97,7.78,
+FY2005-2008,Professional services,10,2976.0,1378.0,46.3,44.52,48.1,
+FY2005-2008,Professional services,15,2972.0,2126.0,71.53,69.88,73.13,
+FY2005-2008,Real estate and rental,1,605.0,3.0,0.5,0.17,1.45,few events
+FY2005-2008,Real estate and rental,3,605.0,36.0,5.95,4.33,8.13,
+FY2005-2008,Real estate and rental,5,605.0,58.0,9.59,7.49,12.19,
+FY2005-2008,Real estate and rental,10,605.0,204.0,33.72,30.07,37.58,
+FY2005-2008,Real estate and rental,15,605.0,319.0,52.73,48.74,56.68,
+FY2005-2008,Transportation and warehousing,1,552.0,4.0,0.72,0.28,1.85,few events
+FY2005-2008,Transportation and warehousing,3,552.0,26.0,4.71,3.23,6.81,
+FY2005-2008,Transportation and warehousing,5,552.0,49.0,8.88,6.78,11.54,
+FY2005-2008,Transportation and warehousing,10,552.0,231.0,41.85,37.8,46.01,
+FY2005-2008,Transportation and warehousing,15,550.0,362.0,65.82,61.76,69.66,
+FY2005-2008,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Utilities,10,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Utilities,15,,,,,,suppressed (fewer than 30 loans)
+FY2005-2008,Wholesale (excl. grocery),1,1668.0,11.0,0.66,0.37,1.18,
+FY2005-2008,Wholesale (excl. grocery),3,1668.0,71.0,4.26,3.39,5.34,
+FY2005-2008,Wholesale (excl. grocery),5,1668.0,161.0,9.65,8.33,11.16,
+FY2005-2008,Wholesale (excl. grocery),10,1668.0,851.0,51.02,48.62,53.41,
+FY2005-2008,Wholesale (excl. grocery),15,1668.0,1200.0,71.94,69.74,74.05,
+FY2009-2012,Accommodation (excl. food services),1,1045.0,4.0,0.38,0.15,0.98,few events
+FY2009-2012,Accommodation (excl. food services),3,1045.0,93.0,8.9,7.32,10.78,
+FY2009-2012,Accommodation (excl. food services),5,1045.0,262.0,25.07,22.54,27.79,
+FY2009-2012,Accommodation (excl. food services),10,1044.0,596.0,57.09,54.07,60.06,
+FY2009-2012,Accommodation (excl. food services),15,506.0,369.0,72.92,68.89,76.61,
+FY2009-2012,Administrative and waste services,1,641.0,4.0,0.62,0.24,1.59,few events
+FY2009-2012,Administrative and waste services,3,641.0,42.0,6.55,4.88,8.74,
+FY2009-2012,Administrative and waste services,5,641.0,111.0,17.32,14.58,20.44,
+FY2009-2012,Administrative and waste services,10,641.0,371.0,57.88,54.02,61.64,
+FY2009-2012,Administrative and waste services,15,376.0,294.0,78.19,73.74,82.07,
+FY2009-2012,Agriculture and forestry,1,130.0,1.0,0.77,0.14,4.23,few events
+FY2009-2012,Agriculture and forestry,3,130.0,8.0,6.15,3.15,11.67,few events
+FY2009-2012,Agriculture and forestry,5,130.0,21.0,16.15,10.82,23.44,
+FY2009-2012,Agriculture and forestry,10,130.0,65.0,50.0,41.53,58.47,
+FY2009-2012,Agriculture and forestry,15,55.0,40.0,72.73,59.77,82.72,
+FY2009-2012,"Arts, entertainment and recreation",1,502.0,3.0,0.6,0.2,1.74,few events
+FY2009-2012,"Arts, entertainment and recreation",3,502.0,29.0,5.78,4.05,8.17,
+FY2009-2012,"Arts, entertainment and recreation",5,502.0,93.0,18.53,15.37,22.16,
+FY2009-2012,"Arts, entertainment and recreation",10,502.0,259.0,51.59,47.23,55.94,
+FY2009-2012,"Arts, entertainment and recreation",15,240.0,173.0,72.08,66.09,77.38,
+FY2009-2012,Construction,1,1424.0,11.0,0.77,0.43,1.38,
+FY2009-2012,Construction,3,1424.0,80.0,5.62,4.54,6.94,
+FY2009-2012,Construction,5,1424.0,232.0,16.29,14.47,18.3,
+FY2009-2012,Construction,10,1424.0,814.0,57.16,54.58,59.71,
+FY2009-2012,Construction,15,873.0,658.0,75.37,72.41,78.11,
+FY2009-2012,Education,1,325.0,2.0,0.62,0.17,2.22,few events
+FY2009-2012,Education,3,325.0,15.0,4.62,2.82,7.47,
+FY2009-2012,Education,5,325.0,43.0,13.23,9.97,17.35,
+FY2009-2012,Education,10,325.0,152.0,46.77,41.41,52.2,
+FY2009-2012,Education,15,156.0,107.0,68.59,60.93,75.35,
+FY2009-2012,Finance and insurance,1,454.0,0.0,0.0,0.0,0.84,few events
+FY2009-2012,Finance and insurance,3,454.0,12.0,2.64,1.52,4.56,
+FY2009-2012,Finance and insurance,5,454.0,62.0,13.66,10.8,17.12,
+FY2009-2012,Finance and insurance,10,454.0,248.0,54.63,50.03,59.15,
+FY2009-2012,Finance and insurance,15,273.0,214.0,78.39,73.13,82.86,
+FY2009-2012,Health care and social assistance,1,4551.0,12.0,0.26,0.15,0.46,
+FY2009-2012,Health care and social assistance,3,4551.0,206.0,4.53,3.96,5.17,
+FY2009-2012,Health care and social assistance,5,4551.0,667.0,14.66,13.66,15.71,
+FY2009-2012,Health care and social assistance,10,4551.0,2323.0,51.04,49.59,52.49,
+FY2009-2012,Health care and social assistance,15,2483.0,1769.0,71.24,69.43,72.99,
+FY2009-2012,Information,1,229.0,4.0,1.75,0.68,4.4,few events
+FY2009-2012,Information,3,229.0,20.0,8.73,5.72,13.1,
+FY2009-2012,Information,5,229.0,55.0,24.02,18.94,29.95,
+FY2009-2012,Information,10,229.0,142.0,62.01,55.57,68.05,
+FY2009-2012,Information,15,127.0,90.0,70.87,62.44,78.06,
+FY2009-2012,Management of companies,1,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Management of companies,3,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Management of companies,5,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Management of companies,10,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Management of companies,15,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Manufacturing (excl. food),1,2759.0,16.0,0.58,0.36,0.94,
+FY2009-2012,Manufacturing (excl. food),3,2759.0,174.0,6.31,5.46,7.28,
+FY2009-2012,Manufacturing (excl. food),5,2759.0,554.0,20.08,18.63,21.62,
+FY2009-2012,Manufacturing (excl. food),10,2757.0,1758.0,63.76,61.95,65.54,
+FY2009-2012,Manufacturing (excl. food),15,1486.0,1182.0,79.54,77.42,81.52,
+FY2009-2012,"Mining, oil and gas",1,31.0,1.0,3.23,0.57,16.19,few events
+FY2009-2012,"Mining, oil and gas",3,31.0,3.0,9.68,3.35,24.9,few events
+FY2009-2012,"Mining, oil and gas",5,31.0,6.0,19.35,9.19,36.28,few events
+FY2009-2012,"Mining, oil and gas",10,31.0,20.0,64.52,46.95,78.88,
+FY2009-2012,"Mining, oil and gas",15,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Other services,1,1934.0,9.0,0.47,0.25,0.88,few events
+FY2009-2012,Other services,3,1934.0,86.0,4.45,3.61,5.46,
+FY2009-2012,Other services,5,1934.0,284.0,14.68,13.18,16.33,
+FY2009-2012,Other services,10,1934.0,990.0,51.19,48.96,53.41,
+FY2009-2012,Other services,15,984.0,703.0,71.44,68.54,74.18,
+FY2009-2012,Professional services,1,2477.0,14.0,0.57,0.34,0.95,
+FY2009-2012,Professional services,3,2477.0,133.0,5.37,4.55,6.33,
+FY2009-2012,Professional services,5,2477.0,467.0,18.85,17.36,20.44,
+FY2009-2012,Professional services,10,2477.0,1460.0,58.94,56.99,60.86,
+FY2009-2012,Professional services,15,1449.0,1143.0,78.88,76.71,80.91,
+FY2009-2012,Real estate and rental,1,458.0,3.0,0.66,0.22,1.91,few events
+FY2009-2012,Real estate and rental,3,458.0,27.0,5.9,4.08,8.44,
+FY2009-2012,Real estate and rental,5,458.0,95.0,20.74,17.28,24.69,
+FY2009-2012,Real estate and rental,10,457.0,274.0,59.96,55.4,64.35,
+FY2009-2012,Real estate and rental,15,201.0,155.0,77.11,70.83,82.38,
+FY2009-2012,Transportation and warehousing,1,521.0,2.0,0.38,0.11,1.39,few events
+FY2009-2012,Transportation and warehousing,3,521.0,38.0,7.29,5.36,9.85,
+FY2009-2012,Transportation and warehousing,5,521.0,112.0,21.5,18.19,25.23,
+FY2009-2012,Transportation and warehousing,10,521.0,297.0,57.01,52.72,61.19,
+FY2009-2012,Transportation and warehousing,15,285.0,212.0,74.39,69.02,79.11,
+FY2009-2012,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Utilities,10,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Utilities,15,,,,,,suppressed (fewer than 30 loans)
+FY2009-2012,Wholesale (excl. grocery),1,1579.0,12.0,0.76,0.44,1.32,
+FY2009-2012,Wholesale (excl. grocery),3,1579.0,135.0,8.55,7.27,10.03,
+FY2009-2012,Wholesale (excl. grocery),5,1579.0,395.0,25.02,22.94,27.21,
+FY2009-2012,Wholesale (excl. grocery),10,1579.0,1020.0,64.6,62.21,66.92,
+FY2009-2012,Wholesale (excl. grocery),15,915.0,736.0,80.44,77.74,82.88,
+FY2013-2016,Accommodation (excl. food services),1,1203.0,13.0,1.08,0.63,1.84,
+FY2013-2016,Accommodation (excl. food services),3,1203.0,171.0,14.21,12.35,16.3,
+FY2013-2016,Accommodation (excl. food services),5,1203.0,375.0,31.17,28.62,33.85,
+FY2013-2016,Accommodation (excl. food services),10,860.0,541.0,62.91,59.63,66.07,
+FY2013-2016,Administrative and waste services,1,537.0,4.0,0.74,0.29,1.9,few events
+FY2013-2016,Administrative and waste services,3,537.0,55.0,10.24,7.95,13.1,
+FY2013-2016,Administrative and waste services,5,537.0,134.0,24.95,21.48,28.78,
+FY2013-2016,Administrative and waste services,10,432.0,258.0,59.72,55.03,64.24,
+FY2013-2016,Agriculture and forestry,1,130.0,1.0,0.77,0.14,4.23,few events
+FY2013-2016,Agriculture and forestry,3,130.0,7.0,5.38,2.63,10.7,few events
+FY2013-2016,Agriculture and forestry,5,130.0,23.0,17.69,12.09,25.15,
+FY2013-2016,Agriculture and forestry,10,97.0,46.0,47.42,37.77,57.27,
+FY2013-2016,"Arts, entertainment and recreation",1,585.0,7.0,1.2,0.58,2.45,few events
+FY2013-2016,"Arts, entertainment and recreation",3,585.0,48.0,8.21,6.24,10.71,
+FY2013-2016,"Arts, entertainment and recreation",5,585.0,119.0,20.34,17.28,23.79,
+FY2013-2016,"Arts, entertainment and recreation",10,393.0,235.0,59.8,54.88,64.53,
+FY2013-2016,Construction,1,1529.0,11.0,0.72,0.4,1.28,
+FY2013-2016,Construction,3,1529.0,135.0,8.83,7.51,10.36,
+FY2013-2016,Construction,5,1529.0,355.0,23.22,21.17,25.4,
+FY2013-2016,Construction,10,1273.0,744.0,58.44,55.72,61.12,
+FY2013-2016,Education,1,360.0,1.0,0.28,0.05,1.56,few events
+FY2013-2016,Education,3,360.0,21.0,5.83,3.85,8.75,
+FY2013-2016,Education,5,360.0,66.0,18.33,14.68,22.66,
+FY2013-2016,Education,10,272.0,138.0,50.74,44.83,56.62,
+FY2013-2016,Finance and insurance,1,365.0,4.0,1.1,0.43,2.78,few events
+FY2013-2016,Finance and insurance,3,365.0,21.0,5.75,3.79,8.63,
+FY2013-2016,Finance and insurance,5,365.0,79.0,21.64,17.73,26.15,
+FY2013-2016,Finance and insurance,10,309.0,184.0,59.55,53.99,64.87,
+FY2013-2016,Health care and social assistance,1,2809.0,23.0,0.82,0.55,1.23,
+FY2013-2016,Health care and social assistance,3,2809.0,190.0,6.76,5.89,7.75,
+FY2013-2016,Health care and social assistance,5,2809.0,567.0,20.19,18.74,21.71,
+FY2013-2016,Health care and social assistance,10,2193.0,1137.0,51.85,49.75,53.93,
+FY2013-2016,Information,1,164.0,1.0,0.61,0.11,3.37,few events
+FY2013-2016,Information,3,164.0,10.0,6.1,3.35,10.86,
+FY2013-2016,Information,5,164.0,35.0,21.34,15.76,28.23,
+FY2013-2016,Information,10,127.0,79.0,62.2,53.53,70.16,
+FY2013-2016,Management of companies,1,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Management of companies,3,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Management of companies,5,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Management of companies,10,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Manufacturing (excl. food),1,2371.0,26.0,1.1,0.75,1.6,
+FY2013-2016,Manufacturing (excl. food),3,2371.0,218.0,9.19,8.1,10.42,
+FY2013-2016,Manufacturing (excl. food),5,2371.0,572.0,24.12,22.45,25.89,
+FY2013-2016,Manufacturing (excl. food),10,1921.0,1238.0,64.45,62.28,66.56,
+FY2013-2016,"Mining, oil and gas",1,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,"Mining, oil and gas",3,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,"Mining, oil and gas",5,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,"Mining, oil and gas",10,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Other services,1,1760.0,14.0,0.8,0.47,1.33,
+FY2013-2016,Other services,3,1760.0,127.0,7.22,6.1,8.52,
+FY2013-2016,Other services,5,1760.0,366.0,20.8,18.96,22.75,
+FY2013-2016,Other services,10,1339.0,717.0,53.55,50.87,56.2,
+FY2013-2016,Professional services,1,1802.0,16.0,0.89,0.55,1.44,
+FY2013-2016,Professional services,3,1802.0,158.0,8.77,7.55,10.16,
+FY2013-2016,Professional services,5,1802.0,415.0,23.03,21.14,25.03,
+FY2013-2016,Professional services,10,1469.0,881.0,59.97,57.44,62.45,
+FY2013-2016,Public administration,1,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Public administration,3,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Public administration,5,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Public administration,10,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Real estate and rental,1,727.0,9.0,1.24,0.65,2.34,few events
+FY2013-2016,Real estate and rental,3,727.0,117.0,16.09,13.6,18.94,
+FY2013-2016,Real estate and rental,5,727.0,230.0,31.64,28.36,35.11,
+FY2013-2016,Real estate and rental,10,570.0,353.0,61.93,57.88,65.82,
+FY2013-2016,Transportation and warehousing,1,554.0,6.0,1.08,0.5,2.34,few events
+FY2013-2016,Transportation and warehousing,3,554.0,63.0,11.37,8.99,14.29,
+FY2013-2016,Transportation and warehousing,5,554.0,147.0,26.53,23.03,30.36,
+FY2013-2016,Transportation and warehousing,10,447.0,279.0,62.42,57.84,66.78,
+FY2013-2016,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Utilities,10,,,,,,suppressed (fewer than 30 loans)
+FY2013-2016,Wholesale (excl. grocery),1,1331.0,8.0,0.6,0.3,1.18,few events
+FY2013-2016,Wholesale (excl. grocery),3,1331.0,161.0,12.1,10.45,13.96,
+FY2013-2016,Wholesale (excl. grocery),5,1331.0,384.0,28.85,26.48,31.34,
+FY2013-2016,Wholesale (excl. grocery),10,1134.0,715.0,63.05,60.2,65.81,
+FY2017-2020,Accommodation (excl. food services),1,1023.0,7.0,0.68,0.33,1.41,few events
+FY2017-2020,Accommodation (excl. food services),3,1009.0,85.0,8.42,6.86,10.3,
+FY2017-2020,Accommodation (excl. food services),5,917.0,199.0,21.7,19.15,24.48,
+FY2017-2020,Administrative and waste services,1,614.0,6.0,0.98,0.45,2.12,few events
+FY2017-2020,Administrative and waste services,3,613.0,55.0,8.97,6.96,11.5,
+FY2017-2020,Administrative and waste services,5,586.0,118.0,20.14,17.09,23.57,
+FY2017-2020,Agriculture and forestry,1,101.0,2.0,1.98,0.54,6.93,few events
+FY2017-2020,Agriculture and forestry,3,100.0,10.0,10.0,5.52,17.44,
+FY2017-2020,Agriculture and forestry,5,90.0,23.0,25.56,17.67,35.44,
+FY2017-2020,"Arts, entertainment and recreation",1,584.0,7.0,1.2,0.58,2.45,few events
+FY2017-2020,"Arts, entertainment and recreation",3,580.0,51.0,8.79,6.75,11.38,
+FY2017-2020,"Arts, entertainment and recreation",5,530.0,102.0,19.25,16.12,22.82,
+FY2017-2020,Construction,1,1871.0,21.0,1.12,0.74,1.71,
+FY2017-2020,Construction,3,1870.0,173.0,9.25,8.02,10.65,
+FY2017-2020,Construction,5,1782.0,378.0,21.21,19.38,23.17,
+FY2017-2020,Education,1,343.0,1.0,0.29,0.05,1.63,few events
+FY2017-2020,Education,3,340.0,18.0,5.29,3.37,8.21,
+FY2017-2020,Education,5,311.0,43.0,13.83,10.43,18.11,
+FY2017-2020,Finance and insurance,1,412.0,3.0,0.73,0.25,2.12,few events
+FY2017-2020,Finance and insurance,3,410.0,37.0,9.02,6.62,12.19,
+FY2017-2020,Finance and insurance,5,391.0,88.0,22.51,18.65,26.9,
+FY2017-2020,Health care and social assistance,1,2733.0,17.0,0.62,0.39,0.99,
+FY2017-2020,Health care and social assistance,3,2719.0,206.0,7.58,6.64,8.63,
+FY2017-2020,Health care and social assistance,5,2496.0,428.0,17.15,15.72,18.68,
+FY2017-2020,Information,1,145.0,3.0,2.07,0.71,5.91,few events
+FY2017-2020,Information,3,145.0,16.0,11.03,6.91,17.17,
+FY2017-2020,Information,5,136.0,32.0,23.53,17.19,31.32,
+FY2017-2020,Management of companies,1,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Management of companies,3,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Management of companies,5,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Manufacturing (excl. food),1,2082.0,26.0,1.25,0.85,1.82,
+FY2017-2020,Manufacturing (excl. food),3,2075.0,184.0,8.87,7.72,10.17,
+FY2017-2020,Manufacturing (excl. food),5,1932.0,377.0,19.51,17.81,21.34,
+FY2017-2020,"Mining, oil and gas",1,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,"Mining, oil and gas",3,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,"Mining, oil and gas",5,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Other services,1,2055.0,40.0,1.95,1.43,2.64,
+FY2017-2020,Other services,3,2050.0,228.0,11.12,9.83,12.56,
+FY2017-2020,Other services,5,1901.0,378.0,19.88,18.15,21.74,
+FY2017-2020,Professional services,1,1885.0,17.0,0.9,0.56,1.44,
+FY2017-2020,Professional services,3,1875.0,173.0,9.23,8.0,10.62,
+FY2017-2020,Professional services,5,1782.0,376.0,21.1,19.27,23.06,
+FY2017-2020,Public administration,1,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Public administration,3,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Public administration,5,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Real estate and rental,1,730.0,17.0,2.33,1.46,3.7,
+FY2017-2020,Real estate and rental,3,728.0,131.0,17.99,15.37,20.95,
+FY2017-2020,Real estate and rental,5,682.0,188.0,27.57,24.35,31.04,
+FY2017-2020,Transportation and warehousing,1,548.0,11.0,2.01,1.12,3.56,
+FY2017-2020,Transportation and warehousing,3,547.0,70.0,12.8,10.25,15.86,
+FY2017-2020,Transportation and warehousing,5,519.0,147.0,28.32,24.62,32.35,
+FY2017-2020,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2017-2020,Wholesale (excl. grocery),1,1041.0,13.0,1.25,0.73,2.12,
+FY2017-2020,Wholesale (excl. grocery),3,1037.0,133.0,12.83,10.93,15.0,
+FY2017-2020,Wholesale (excl. grocery),5,988.0,252.0,25.51,22.89,28.32,
+FY2021-2026,Accommodation (excl. food services),1,942.0,11.0,1.17,0.65,2.08,
+FY2021-2026,Accommodation (excl. food services),3,441.0,37.0,8.39,6.15,11.35,
+FY2021-2026,Accommodation (excl. food services),5,81.0,19.0,23.46,15.56,33.75,
+FY2021-2026,Administrative and waste services,1,724.0,9.0,1.24,0.66,2.35,few events
+FY2021-2026,Administrative and waste services,3,453.0,28.0,6.18,4.31,8.79,
+FY2021-2026,Administrative and waste services,5,102.0,15.0,14.71,9.12,22.85,
+FY2021-2026,Agriculture and forestry,1,126.0,1.0,0.79,0.14,4.36,few events
+FY2021-2026,Agriculture and forestry,3,76.0,3.0,3.95,1.35,10.97,few events
+FY2021-2026,Agriculture and forestry,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,"Arts, entertainment and recreation",1,651.0,8.0,1.23,0.62,2.41,few events
+FY2021-2026,"Arts, entertainment and recreation",3,339.0,19.0,5.6,3.62,8.59,
+FY2021-2026,"Arts, entertainment and recreation",5,47.0,10.0,21.28,11.99,34.9,
+FY2021-2026,Construction,1,2335.0,36.0,1.54,1.12,2.13,
+FY2021-2026,Construction,3,1410.0,102.0,7.23,5.99,8.71,
+FY2021-2026,Construction,5,335.0,68.0,20.3,16.34,24.93,
+FY2021-2026,Education,1,369.0,3.0,0.81,0.28,2.36,few events
+FY2021-2026,Education,3,195.0,11.0,5.64,3.18,9.82,
+FY2021-2026,Education,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Finance and insurance,1,488.0,6.0,1.23,0.56,2.66,few events
+FY2021-2026,Finance and insurance,3,333.0,19.0,5.71,3.68,8.74,
+FY2021-2026,Finance and insurance,5,90.0,10.0,11.11,6.15,19.26,
+FY2021-2026,Health care and social assistance,1,3360.0,36.0,1.07,0.77,1.48,
+FY2021-2026,Health care and social assistance,3,1999.0,122.0,6.1,5.14,7.24,
+FY2021-2026,Health care and social assistance,5,372.0,42.0,11.29,8.46,14.91,
+FY2021-2026,Information,1,134.0,1.0,0.75,0.13,4.11,few events
+FY2021-2026,Information,3,89.0,7.0,7.87,3.86,15.36,few events
+FY2021-2026,Information,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Management of companies,1,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Management of companies,3,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Management of companies,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Manufacturing (excl. food),1,2183.0,41.0,1.88,1.39,2.54,
+FY2021-2026,Manufacturing (excl. food),3,1429.0,117.0,8.19,6.88,9.72,
+FY2021-2026,Manufacturing (excl. food),5,297.0,31.0,10.44,7.45,14.43,
+FY2021-2026,"Mining, oil and gas",1,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,"Mining, oil and gas",3,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,"Mining, oil and gas",5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Other services,1,2366.0,40.0,1.69,1.24,2.29,
+FY2021-2026,Other services,3,1350.0,95.0,7.04,5.79,8.53,
+FY2021-2026,Other services,5,244.0,32.0,13.11,9.45,17.93,
+FY2021-2026,Professional services,1,2238.0,31.0,1.39,0.98,1.96,
+FY2021-2026,Professional services,3,1528.0,82.0,5.37,4.34,6.61,
+FY2021-2026,Professional services,5,333.0,44.0,13.21,9.99,17.27,
+FY2021-2026,Public administration,1,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Public administration,3,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Public administration,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Real estate and rental,1,889.0,14.0,1.57,0.94,2.63,
+FY2021-2026,Real estate and rental,3,606.0,46.0,7.59,5.74,9.98,
+FY2021-2026,Real estate and rental,5,133.0,21.0,15.79,10.57,22.93,
+FY2021-2026,Transportation and warehousing,1,606.0,19.0,3.14,2.02,4.84,
+FY2021-2026,Transportation and warehousing,3,368.0,32.0,8.7,6.23,12.02,
+FY2021-2026,Transportation and warehousing,5,86.0,11.0,12.79,7.29,21.47,
+FY2021-2026,Utilities,1,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Utilities,3,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Utilities,5,,,,,,suppressed (fewer than 30 loans)
+FY2021-2026,Wholesale (excl. grocery),1,1230.0,11.0,0.89,0.5,1.59,
+FY2021-2026,Wholesale (excl. grocery),3,807.0,56.0,6.94,5.38,8.9,
+FY2021-2026,Wholesale (excl. grocery),5,192.0,30.0,15.62,11.17,21.43,
