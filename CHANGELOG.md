@@ -1,5 +1,19 @@
 # Changes
 
+## Versions and dates
+
+All five versions were first published on 31 December 2026. Times are US Eastern.
+
+| Version | First GitHub release | Zenodo DOI | Files on Zenodo |
+|---|---|---|---|
+| 1.0.4 | 20:52 | [10.5281/zenodo.25855692](https://doi.org/10.5281/zenodo.25855692) | Open. This is the current version |
+| 1.0.3 | 19:59 | [10.5281/zenodo.25855388](https://doi.org/10.5281/zenodo.25855388) | Restricted |
+| 1.0.2 | 19:30 | [10.5281/zenodo.25855024](https://doi.org/10.5281/zenodo.25855024) | Restricted |
+| 1.0.1 | 19:15 | [10.5281/zenodo.25854561](https://doi.org/10.5281/zenodo.25854561) | Restricted |
+| 1.0.0 | 18:17 | [10.5281/zenodo.25852447](https://doi.org/10.5281/zenodo.25852447) | Restricted |
+
+Versions 1.0.0 to 1.0.3 held a loan-level file, which the author chose to stop releasing. Their descriptions stay public on Zenodo. The author keeps the original repository, with its full history, as a private archive. This repository was started on 31 December 2026 with the files of version 1.0.4, so its commit history begins there. This table was added after the 1.0.4 release.
+
 ## 1.0.4
 - The release now holds grouped results only. The loan-level file that was part of versions 1.0.0 to 1.0.3 is no longer included. The code still builds it on the user's own computer from SBA's public files.
 - Report section IV: added the 69 duplicate rows, so that the count reconciles from 230,665 rows to 160,625.
