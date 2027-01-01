@@ -1,0 +1,52 @@
+QA REPORT, SBA files as of 2026-09-30
+
+Row accounting
+  504: read 230,665; exact duplicates 69; excluded industries 48,049; no industry code 21,922; kept 160,625
+[PASS] 504 rows add up
+  7(a): read 1,976,761; exact duplicates 1,923; excluded industries 493,189; no industry code 203,802; kept 1,277,847
+[PASS] 7(a) rows add up
+[PASS] Local loan file row count matches: 160,625
+[PASS] No excluded sector in the local loan file
+[PASS] FY2021 504 approvals match the Congressional Research Service (R41184: 9,676 loans, over $8.2 billion): 9,676 loans, $8.22 billion (all industries, count only)
+[PASS] No excluded code survives loading
+[PASS] Every row maps to a named sector: []
+[PASS] chargeoff at 1 years rebuilt from the local loan file: 18/111,283 = 0.02%
+[PASS] early_payoff at 1 years rebuilt from the local loan file: 868/96,037 = 0.90%
+[PASS] paid_in_full at 1 years rebuilt from the local loan file: 868/96,037 = 0.90%
+[PASS] chargeoff at 3 years rebuilt from the local loan file: 991/103,967 = 0.95%
+[PASS] early_payoff at 3 years rebuilt from the local loan file: 5,938/88,721 = 6.69%
+[PASS] paid_in_full at 3 years rebuilt from the local loan file: 5,938/88,721 = 6.69%
+[PASS] chargeoff at 5 years rebuilt from the local loan file: 3,191/93,824 = 3.40%
+[PASS] early_payoff at 5 years rebuilt from the local loan file: 12,949/78,578 = 16.48%
+[PASS] paid_in_full at 5 years rebuilt from the local loan file: 12,949/78,578 = 16.48%
+[PASS] chargeoff at 10 years rebuilt from the local loan file: 6,366/72,972 = 8.72%
+[PASS] early_payoff at 10 years rebuilt from the local loan file: 28,456/57,726 = 49.29%
+[PASS] paid_in_full at 10 years rebuilt from the local loan file: 29,180/57,726 = 50.55%
+[PASS] chargeoff at 15 years rebuilt from the local loan file: 6,576/51,391 = 12.80%
+[PASS] early_payoff at 15 years rebuilt from the local loan file: 24,081/36,145 = 66.62%
+[PASS] paid_in_full at 15 years rebuilt from the local loan file: 24,522/36,145 = 67.84%
+[PASS] Curve agrees with the simple count at 10 years, FY2001-2004: 7.41% vs 7.41%
+[PASS] Curve agrees with the simple count at 10 years, FY2005-2008: 18.31% vs 18.31%
+[PASS] Curve agrees with the simple count at 10 years, FY2009-2012: 2.59% vs 2.59%
+[PASS] Charge-off horizons never decrease for a loan
+[PASS] No published cell holds fewer than 30 loans; all rates lie between 0 and 100
+[PASS] Released tables are grouped: every loan count shown is at least 30
+[PASS] No loan-level file or borrower field among the released data: largest table has 1,106 rows
+[PASS] No released table has a row for an excluded industry: 20 sectors, 78 three-digit industries
+[PASS] Every withheld lookup row points to a published row
+[PASS] Charged off plus paid in full never exceeds 100%: largest total 95.7%
+
+Term integrity (does the loan term survive a default?)
+        program      outcome  loans  median_term_months  whole_year_term_pct  term_240_plus_pct
+            504  charged off   7091               240.0                100.0               95.1
+            504 paid in full  64934               240.0                100.0               95.3
+7(a) term loans  charged off  75832                58.0                 10.2                2.9
+7(a) term loans paid in full 429629               100.0                 83.0               18.1
+[PASS] 504 terms intact after charge-off
+  7(a): 10.2% of charged-off loans have a whole-year term vs 83.0% of paid-off loans, so the 7(a) term field is not used.
+
+Industry code missing, after excluded industries are removed: FY1991-2000 58.7%, FY2001-2026 0.44%
+Placeholder payoff date 2005-05-31: 5,924 504 rows kept in the file
+Local loan file, seven descriptive traits only (outcome and timing columns not counted, so this is not a privacy guarantee): rows sharing their traits with fewer than 5 rows: 27.88% before coarsening, 0.73% after; unique 0.08%
+
+ALL CHECKS PASSED
