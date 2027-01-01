@@ -1,0 +1,19 @@
+{
+  "authors": [
+    {
+      "name": "Flavia Abane Ayolka",
+      "family": "Ayolka",
+      "given": "Flavia Abane",
+      "orcid": "0009-0002-0001-7550",
+      "email": "ayolkaflavia@gmail.com",
+      "affiliation": "Independent Researcher, Westbrook, Maine, USA",
+      "github": "Flavia-Abane-Ayolka",
+      "roles": [
+        "Conceptualization"
+      ],
+      "corresponding": true
+    }
+  ],
+  "collaborators": [],
+  "author_statement": "The author read the full report and approved its release."
+}
